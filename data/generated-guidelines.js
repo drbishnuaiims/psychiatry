@@ -888,5 +888,44 @@ window.GENERATED_GUIDELINES = [
     ],
     "url": "disorders/ocrd/ocd-guidelines-ips-cpg.html",
     "readTime": "1 min read"
+  },
+  {
+    "title": "Chronic Insomnia — OPD Clinical Guide",
+    "shortTitle": "Chronic Insomnia",
+    "authors": "Psychiatry CPG Notes",
+    "year": "",
+    "journal": "CPG",
+    "category": "CPG",
+    "description": "Practical outpatient clinical guide to the assessment and management of chronic insomnia.",
+    "tags": ["Insomnia", "CPG"],
+    "keywords": ["chronic insomnia", "OPD clinical guide", "insomnia management"],
+    "url": "cpg/insomnia-cpg.html",
+    "readTime": "1 min read"
+  },
+  {
+    "title": "Parkinson’s Disease | Thursday Musing — Clinical Pearls",
+    "shortTitle": "Parkinson’s Disease",
+    "authors": "Psychiatry CPG Notes",
+    "year": "",
+    "journal": "CPG",
+    "category": "CPG",
+    "description": "Psychiatrist-focused clinical learning resource on Parkinson’s disease and related psychiatric care.",
+    "tags": ["Parkinson’s Disease", "CPG"],
+    "keywords": ["Parkinson’s disease", "neurology", "clinical pearls"],
+    "url": "cpg/parkinsons.html",
+    "readTime": "1 min read"
+  },
+  {
+    "title": "Parkinson’s Foundation Expert Briefing | Medications 101",
+    "shortTitle": "Parkinson’s Medications 101",
+    "authors": "Parkinson’s Foundation",
+    "year": "",
+    "journal": "CPG",
+    "category": "CPG",
+    "description": "Interactive educational companion covering Parkinson’s medications, disease progression, motor and non-motor symptoms, and advanced therapies.",
+    "tags": ["Parkinson’s Disease", "Medications", "CPG"],
+    "keywords": ["Parkinson’s medications", "motor fluctuations", "advanced therapies"],
+    "url": "cpg/parkinsons-pharmacology.html",
+    "readTime": "1 min read"
   }
 ];
