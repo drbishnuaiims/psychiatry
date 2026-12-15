@@ -5,49 +5,46 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Books | Psychiatry Clinical Library</title>
 <style>
-:root{color-scheme:light;--bg:#f5f5f7;--side:#ececf0;--card:#fff;--text:#1d1d1f;--sub:#6e6e73;--line:rgba(0,0,0,.09);--blue:#0066cc;--fill:rgba(118,118,128,.13);--glass:rgba(245,245,247,.78)}
-:root[data-theme="dark"]{color-scheme:dark;--bg:#000;--side:#111113;--card:#1c1c1e;--text:#f5f5f7;--sub:#98989d;--line:rgba(255,255,255,.11);--blue:#2997ff;--fill:rgba(118,118,128,.24);--glass:rgba(0,0,0,.72)}
+:root{color-scheme:light;--bg:#f5f5f7;--card:#fff;--text:#1d1d1f;--sub:#6e6e73;--line:rgba(0,0,0,.09);--blue:#0071e3;--fill:rgba(118,118,128,.13);--glass:rgba(245,245,247,.78);--shadow:0 14px 36px rgba(0,0,0,.08)}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#000;--card:#1c1c1e;--text:#f5f5f7;--sub:#98989d;--line:rgba(255,255,255,.11);--blue:#2997ff;--fill:rgba(118,118,128,.24);--glass:rgba(0,0,0,.72)}
 *{box-sizing:border-box;margin:0;padding:0}
-body{background:var(--bg);color:var(--text);font:16px/1.45 -apple-system,BlinkMacSystemFont,"SF Pro Text","Inter","Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+body{background:radial-gradient(680px 360px at 52% -160px,rgba(0,113,227,.15),transparent 72%),var(--bg);color:var(--text);font:16px/1.45 -apple-system,BlinkMacSystemFont,"SF Pro Text","Inter","Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
 :focus-visible{outline:3px solid var(--blue);outline-offset:2px}
 header{position:sticky;top:0;z-index:5;background:var(--glass);border-bottom:1px solid var(--line);backdrop-filter:blur(22px) saturate(180%);-webkit-backdrop-filter:blur(22px) saturate(180%);padding:env(safe-area-inset-top,0px) max(16px,env(safe-area-inset-right)) 0 max(16px,env(safe-area-inset-left))}
-.bar{height:56px;display:flex;align-items:center;gap:18px}
+.bar{height:58px;display:flex;align-items:center;gap:18px;width:min(1180px,100%);margin:auto}
 .bar strong{margin-right:auto;white-space:nowrap}
 .bar a{color:var(--blue);font-size:15px;white-space:nowrap}
 button{width:36px;height:36px;flex:none;border:0;border-radius:50%;background:var(--fill);color:var(--text);font-size:16px;cursor:pointer}
-.layout{display:grid;grid-template-columns:280px minmax(0,1fr);min-height:calc(100vh - 57px)}
-aside{background:var(--side);border-right:1px solid var(--line);padding:22px 12px;position:sticky;top:calc(57px + env(safe-area-inset-top,0px));height:calc(100vh - 57px);overflow-y:auto}
-aside h2{font-size:13px;color:var(--sub);padding:0 12px 8px}
-aside a{display:flex;justify-content:space-between;gap:10px;padding:9px 12px;border-radius:10px;font-size:14px}
-aside a:hover{background:var(--fill)}
-aside a[aria-current]{background:var(--blue);color:#fff}
-aside small{opacity:.7}
-main{padding:36px clamp(16px,3.5vw,56px) calc(64px + env(safe-area-inset-bottom,0px))}
-h1{font-size:clamp(30px,3.6vw,48px);line-height:1.1;letter-spacing:-.025em;overflow-wrap:anywhere}
+.layout{width:min(1120px,calc(100% - 40px));min-height:calc(100vh - 58px);margin:auto}
+main{padding:clamp(64px,9vw,108px) 0 calc(72px + env(safe-area-inset-bottom,0px));animation:enter .55s both}
+h1{font-size:clamp(38px,5vw,62px);line-height:1.04;letter-spacing:-.05em;overflow-wrap:anywhere}
+.label{margin:0 0 10px;color:var(--blue);font-size:12px;font-weight:700;letter-spacing:.08em}
 h2.sec{font-size:22px;letter-spacing:-.015em;margin:0 0 14px}
 .sub{color:var(--sub);margin-top:8px}
-input{display:block;width:100%;margin:22px 0 32px;padding:13px 18px;border:0;border-radius:14px;background:var(--fill);color:var(--text);font:inherit}
-.shelf{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:34px 28px}
-.cover{aspect-ratio:3/4;border-radius:5px 13px 13px 5px;padding:20px 16px 16px 24px;display:flex;flex-direction:column;justify-content:space-between;gap:8px;color:#fff;overflow:hidden;background:linear-gradient(90deg,rgba(0,0,0,.28) 0 8px,rgba(255,255,255,.25) 9px,transparent 12px),linear-gradient(160deg,var(--a),var(--b));box-shadow:0 16px 28px -14px rgba(0,0,0,.55);transition:transform .2s}
+input{display:block;width:100%;height:56px;margin:30px 0 38px;padding:13px 18px;border:1px solid var(--line);border-radius:17px;background:var(--glass);box-shadow:var(--shadow);color:var(--text);font:inherit;transition:border-color .2s,box-shadow .2s}input:focus{outline:0;border-color:var(--blue);box-shadow:var(--shadow),0 0 0 4px rgba(0,113,227,.13)}
+.shelf{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:38px 28px}
+.shelf>a{animation:book-in .5s both}.shelf>a:nth-child(2){animation-delay:.05s}.shelf>a:nth-child(3){animation-delay:.1s}.shelf>a:nth-child(4){animation-delay:.15s}.shelf>a:nth-child(5){animation-delay:.2s}.shelf>a:nth-child(6){animation-delay:.25s}.shelf>a:nth-child(7){animation-delay:.3s}
+.cover{position:relative;aspect-ratio:3/4;border-radius:5px 15px 15px 5px;padding:20px 16px 16px 24px;display:flex;flex-direction:column;justify-content:space-between;gap:8px;color:#fff;overflow:hidden;background:linear-gradient(90deg,rgba(0,0,0,.28) 0 8px,rgba(255,255,255,.25) 9px,transparent 12px),linear-gradient(160deg,var(--a),var(--b));box-shadow:0 18px 30px -15px rgba(0,0,0,.6);transition:transform .28s ease,box-shadow .28s ease}.cover::after{content:"";position:absolute;inset:0;background:linear-gradient(145deg,rgba(255,255,255,.17),transparent 42%);pointer-events:none}
 .cover b{font-size:clamp(17px,1.5vw,22px);line-height:1.22;overflow-wrap:anywhere}
 .cover span{font-size:13px;opacity:.85}
-a:hover>.cover{transform:translateY(-5px)}
+a:hover>.cover{transform:translateY(-6px) rotate(.35deg);box-shadow:0 24px 38px -17px rgba(0,0,0,.65)}
 .list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,380px),1fr));gap:10px}
-.row{display:flex;align-items:center;gap:14px;min-height:64px;padding:12px 16px;background:var(--card);border:1px solid var(--line);border-radius:14px}
-.row:hover{border-color:var(--blue)}
+.row{display:flex;align-items:center;gap:14px;min-height:68px;padding:12px 16px;background:var(--card);border:1px solid var(--line);border-radius:16px;transition:transform .2s,border-color .2s,box-shadow .2s}
+.row:hover{transform:translateY(-2px);border-color:var(--blue);box-shadow:var(--shadow)}
 .num{width:34px;height:34px;flex:none;display:grid;place-items:center;border-radius:10px;background:var(--fill);color:var(--blue);font-size:14px;font-weight:600}
 .row span:nth-child(2){flex:1;min-width:0;overflow-wrap:anywhere}
 .row small{display:block;color:var(--sub);font-size:13px}
 .chev{color:var(--sub);font-size:22px}
-.hero{display:flex;align-items:flex-end;gap:28px}
+.hero{position:relative;display:flex;align-items:flex-end;gap:28px}
+.hero::before{content:"BOOK NOTES";position:absolute;transform:translateY(-34px);color:var(--blue);font-size:12px;font-weight:700;letter-spacing:.08em}
 .hero .cover{width:150px;flex:none}
 .hero .cover b{font-size:15px}
-.matches{margin-top:40px}
-@media(max-width:860px){.layout{display:block}aside{display:none}}
+.matches{margin-top:48px}
+@keyframes enter{from{opacity:0;transform:translateY(12px)}}@keyframes book-in{from{opacity:0;transform:translateY(16px) scale(.98)}}
 @media(max-width:560px){
  .bar{gap:14px}.bar strong{font-size:15px}.home{display:none}
- main{padding-top:24px}
+ .layout{width:min(100% - 28px,1120px)}main{padding-top:56px}
  .shelf{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 14px}
  .cover{padding:14px 11px 12px 19px}.cover b{font-size:15px}
  .hero{gap:16px}.hero .cover{width:96px;padding-left:15px}.hero .cover b{font-size:10px}.hero .cover span{display:none}
@@ -57,14 +54,11 @@ a:hover>.cover{transform:translateY(-5px)}
 </head>
 <body>
 <header><div class="bar"><strong>Psychiatry Books</strong><a class="home" href="index.html">Home</a><a href="books.html#">All books</a><button id="theme" aria-label="Toggle day and night mode">☾</button></div></header>
-<div class="layout">
-<aside><h2>Library</h2><nav id="side" aria-label="Books"></nav></aside>
-<main id="app"></main>
-</div>
+<div class="layout"><main id="app"></main></div>
 <script src="data/books-data.js"></script>
 <script>
 (function () {
-  var books = window.BOOKS || [], app = document.getElementById('app'), side = document.getElementById('side');
+  var books = window.BOOKS || [], app = document.getElementById('app');
   var colors = [['#3d9bff','#0047a5'],['#6e6e78','#2c2c34'],['#5e7ce2','#27348b'],['#3aa7c4','#0c4f66']];
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
   function has(s, term) { return s.toLowerCase().indexOf(term) > -1; }
@@ -85,7 +79,7 @@ a:hover>.cover{transform:translateY(-5px)}
   }
   function home() {
     var total = books.reduce(function (n, b) { return n + b.chapters.length; }, 0);
-    app.innerHTML = '<h1>Books</h1><p class="sub">' + books.length + ' books, ' + count(total) + '</p><input id="q" type="search"><div id="out"></div>';
+    app.innerHTML = '<p class="label">BOOK NOTES</p><h1>Read, revise,<br>return to practice.</h1><p class="sub">' + books.length + ' books · ' + count(total) + '</p><input id="q" type="search"><div id="out"></div>';
     search('Search books or chapters', function (term) {
       var found = books.filter(function (b) { return has(b.title, term) || b.chapters.some(function (c) { return has(c.title, term); }); });
       var hits = [];
@@ -98,7 +92,7 @@ a:hover>.cover{transform:translateY(-5px)}
     });
   }
   function bookPage(b) {
-    app.innerHTML = '<div class="hero">' + cover(b) + '<div><h1>' + esc(b.title) + '</h1><p class="sub">' + count(b.chapters.length) + '</p></div></div><input id="q" type="search"><div class="list" id="out"></div>';
+    app.innerHTML = '<div class="hero">' + cover(b) + '<div><p class="label">BOOK NOTES</p><h1>' + esc(b.title) + '</h1><p class="sub">' + count(b.chapters.length) + '</p></div></div><input id="q" type="search"><div class="list" id="out"></div>';
     search('Search in this book', function (term) {
       document.getElementById('out').innerHTML = b.chapters.map(function (c, i) { return has(c.title, term) ? row(c, i + 1) : ''; }).join('') || '<p class="sub">No match. Try a shorter word.</p>';
     });
@@ -107,9 +101,6 @@ a:hover>.cover{transform:translateY(-5px)}
     var id = location.hash.slice(1);
     try { id = decodeURIComponent(id); } catch (e) {}
     var b = books.filter(function (x) { return x.id === id; })[0];
-    side.innerHTML = '<a href="books.html#"' + (b ? '' : ' aria-current="page"') + '>All books</a>' + books.map(function (x) {
-      return '<a href="#' + encodeURIComponent(x.id) + '"' + (x === b ? ' aria-current="page"' : '') + '><span>' + esc(x.title) + '</span><small>' + x.chapters.length + '</small></a>';
-    }).join('');
     if (b) bookPage(b); else home();
     scrollTo(0, 0);
   }
