@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Psychiatric Assessment of ASD – Visual Notes</title>
+<style>
+:root{
+  --bg:#f5f5f7;--card:#fff;--text:#1d1d1f;--sub:#6e6e73;--line:#d2d2d7;
+  --blue:#0071e3;--green:#34c759;--orange:#ff9500;--red:#ff3b30;--purple:#af52de;--teal:#30b0c7;
+  --glass:rgba(245,245,247,.72);--shadow:0 4px 24px rgba(0,0,0,.06);
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#000;--card:#1c1c1e;--text:#f5f5f7;--sub:#98989d;--line:#38383a;--blue:#2997ff;--glass:rgba(0,0,0,.72);--shadow:none}}
+:root[data-theme="dark"]{--bg:#000;--card:#1c1c1e;--text:#f5f5f7;--sub:#98989d;--line:#38383a;--blue:#2997ff;--glass:rgba(0,0,0,.72);--shadow:none}
+*{box-sizing:border-box}
+html{scroll-padding-top:calc(72px + env(safe-area-inset-top,0px));-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Helvetica,Arial,sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased}
+
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:var(--glass);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);-webkit-transform:translateZ(0);transform:translateZ(0);border-bottom:1px solid var(--line)}
+.nav-in{max-width:1000px;margin:auto;display:flex;align-items:center;gap:6px;padding:10px 16px;overflow-x:auto;scrollbar-width:none}
+.nav-in::-webkit-scrollbar{display:none}
+.nav-in b{font-weight:600;font-size:14px;margin-right:10px;white-space:nowrap}
+.nav-in a{color:var(--sub);text-decoration:none;font-size:13px;padding:6px 12px;border-radius:980px;white-space:nowrap;transition:.25s}
+.nav-in a.on{background:var(--text);color:var(--bg)}
+.nav-in button{margin-left:auto}
+#bar{position:absolute;left:0;bottom:-1px;height:2px;width:100%;background:var(--blue);transform:scaleX(0);transform-origin:0 50%;will-change:transform}
+button{font:inherit;cursor:pointer}
+.pill{border:0;background:var(--card);color:var(--text);padding:6px 14px;border-radius:980px;font-size:13px;box-shadow:var(--shadow);white-space:nowrap}
+.pill.active{background:var(--blue);color:#fff}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px;border-radius:8px}
+header{text-align:center;padding:72px 20px 48px;max-width:860px;margin:auto}
+h1{font-size:clamp(34px,7vw,64px);line-height:1.05;letter-spacing:-.03em;font-weight:700;margin:0 0 14px;
+  background:linear-gradient(90deg,var(--blue),var(--purple),var(--orange),var(--blue));background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent}
+@keyframes flow{to{background-position:300% 0}}
+header p{font-size:clamp(17px,2.4vw,22px);color:var(--sub);margin:0 auto;max-width:640px}
+.hero-stats{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:32px}
+.stat{background:var(--card);border-radius:20px;padding:14px 20px;box-shadow:var(--shadow);min-width:130px}
+.stat b{display:block;font-size:26px;letter-spacing:-.02em}.stat span{font-size:13px;color:var(--sub)}
+main{max-width:1000px;margin:auto;padding:0 16px 80px}
+section{margin:56px 0}
+h2{font-size:clamp(28px,4.5vw,40px);letter-spacing:-.025em;margin:0 0 6px;line-height:1.1}
+.lead{color:var(--sub);font-size:18px;margin:0 0 22px;max-width:680px}
+h3{font-size:20px;margin:0 0 8px;letter-spacing:-.01em}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(270px,1fr))}
+.card{background:var(--card);border-radius:22px;padding:22px;box-shadow:var(--shadow)}
+.card p,.card li{font-size:15.5px;margin:4px 0}
+.card ul{padding-left:18px;margin:6px 0}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:8px;background:var(--c,var(--blue))}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:3px 10px;border-radius:980px;background:color-mix(in srgb,var(--c,var(--blue)) 15%,transparent);color:var(--c,var(--blue));margin:2px 4px 2px 0}
+.hy{background:linear-gradient(135deg,#0a84ff22,#af52de22);border:1px solid color-mix(in srgb,var(--purple) 35%,transparent);border-radius:22px;padding:18px 22px;margin-top:14px}
+.hy b:first-child{color:var(--purple)}
+.hy p{margin:4px 0;font-size:15.5px}
+.reveal{opacity:0;transform:translate3d(0,16px,0);transition:opacity .6s ease-out,transform .6s ease-out}
+.reveal.in{opacity:1;transform:none}
+details{background:var(--card);border-radius:18px;padding:0 20px;margin:10px 0;box-shadow:var(--shadow)}
+summary{list-style:none;cursor:pointer;padding:16px 0;font-weight:600;display:flex;justify-content:space-between;align-items:center;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:24px;font-weight:300;color:var(--blue);transition:transform .3s}
+details[open] summary::after{transform:rotate(45deg)}
+details .body{padding:0 0 16px;font-size:15.5px;animation:drop .35s ease}
+@keyframes drop{from{opacity:0;transform:translateY(-6px)}}
+.seg{display:inline-flex;background:color-mix(in srgb,var(--sub) 18%,transparent);border-radius:12px;padding:3px;margin-bottom:16px;flex-wrap:wrap}
+.seg button{border:0;background:none;color:var(--text);padding:7px 16px;border-radius:9px;font-size:14px;transition:.25s}
+.seg button.on{background:var(--card);box-shadow:0 2px 8px rgba(0,0,0,.15);font-weight:600}
+.pane{display:none}.pane.on{display:block;animation:drop .4s ease}
+.timeline{position:relative;display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.timeline .card{border-top:4px solid var(--c)}
+.bars .row{display:grid;grid-template-columns:130px 1fr 54px;align-items:center;gap:10px;margin:10px 0;font-size:14px}
+.track{height:12px;border-radius:9px;background:color-mix(in srgb,var(--sub) 20%,transparent);overflow:hidden}
+.fill{height:100%;width:0;border-radius:9px;background:var(--c,var(--blue));transition:width 1.3s cubic-bezier(.2,.7,.2,1)}
+.tablew{overflow-x:auto;border-radius:18px;background:var(--card);box-shadow:var(--shadow)}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:14.5px}
+th,td{text-align:left;padding:12px 16px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;color:var(--sub);font-weight:600}tr:last-child td{border:0}
+.fc-wrap{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.fc{perspective:900px;height:170px;border:0;background:none;padding:0;text-align:left}
+.fc div{position:relative;width:100%;height:100%;transition:transform .6s cubic-bezier(.2,.7,.2,1);transform-style:preserve-3d}
+.fc.flip div{transform:rotateY(180deg)}
+.fc span{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:22px;padding:20px;display:flex;align-items:center;font-size:16px;background:var(--card);box-shadow:var(--shadow)}
+.fc span:last-child{transform:rotateY(180deg);background:var(--blue);color:#fff;font-size:15px}
+.recall .rc{filter:blur(7px);cursor:pointer;transition:filter .3s;user-select:none}
+.recall .rc.show{filter:none}
+.mind{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:16px 0}
+.mind .core{flex-basis:100%;text-align:center;font-weight:700;font-size:18px}
+footer{text-align:center;color:var(--sub);font-size:13px;padding:30px 20px 60px}
+b{font-weight:600}
+.card b,.hy b,details b{--hl:var(--c,#ffd60a);background:linear-gradient(color-mix(in srgb,var(--hl) 28%,transparent),color-mix(in srgb,var(--hl) 28%,transparent)) no-repeat 0 0/0% 100%;transition:background-size .9s .35s ease;-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:0 2px}
+.in b{background-size:100% 100%}
+.hy b:first-child{background:none}
+.kw{font-weight:600;color:var(--blue);background:color-mix(in srgb,var(--blue) 12%,transparent);padding:1px 7px;border-radius:7px}
+.nohl b,.nohl .kw{background:none!important;color:inherit;padding:0}
+.card{transition:transform .3s,box-shadow .3s}
+@media (hover:hover){.card:hover{transform:translateY(-3px);box-shadow:0 10px 30px rgba(0,0,0,.12)}}
+.map{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.map a{display:block;text-decoration:none;color:var(--text);background:var(--card);border-radius:18px;padding:16px;box-shadow:var(--shadow);border-top:4px solid var(--c);font-size:14px}
+.map a b{display:block;font-size:16px;margin-bottom:2px;background:none!important}
+.map a span{color:var(--sub)}
+@media (max-width:560px){.bars .row{grid-template-columns:100px 1fr 46px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<nav>
+  <div class="nav-in" id="links">
+    <b>ASD Notes</b>
+    <a href="#why">Why they present</a><a href="#start">Starting the assessment</a><a href="#course">Age &amp; course</a><a href="#social">Social communication</a><a href="#rrb">RRBs</a><a href="#rigid">Rigidity</a><a href="#sex">Sex differences</a><a href="#comorb">Comorbidities</a><a href="#scales">Scales</a><a href="#revise">Revise</a>
+    <button class="pill" id="hl" aria-pressed="true">Highlights</button><button class="pill" id="theme" aria-label="Toggle light or dark mode">Theme</button>
+  </div>
+  <div id="bar"></div>
+</nav>
+
+<header>
+  <h1>Psychiatric assessment of ASD</h1>
+  <p>Visual revision notes for DM Child Psychiatry and MD Psychiatry. Source: Textbook of Autism Spectrum Disorders, 2nd ed., pp. 36–43.</p>
+  <div class="hero-stats">
+    <div class="stat"><b data-n="2">0</b><span>core DSM-5 domains</span></div>
+    <div class="stat"><b data-n="84" data-s="%">0</b><span>upper anxiety prevalence</span></div>
+    <div class="stat"><b data-n="70" data-s="%">0</b><span>report a significant fear</span></div>
+    <div class="stat"><b data-n="2">0</b><span>FDA-approved drugs</span></div>
+  </div>
+</header>
+
+<main>
+
+<section id="map" class="reveal">
+  <h2>The big picture</h2>
+  <p class="lead">Eight blocks to hold in your head. Tap one to jump to it.</p>
+  <div class="map">
+    <a href="#why" style="--c:var(--blue)"><b>Why they come</b><span>Comorbidity, crises, cost</span></a>
+    <a href="#start" style="--c:var(--red)"><b>Chief complaint</b><span>Core vs associated symptoms</span></a>
+    <a href="#course" style="--c:var(--green)"><b>Age and course</b><span>Preschool to adult</span></a>
+    <a href="#social" style="--c:var(--teal)"><b>Social communication</b><span>Expressive and receptive</span></a>
+    <a href="#rrb" style="--c:var(--purple)"><b>RRBs</b><span>RMB vs IS</span></a>
+    <a href="#rigid" style="--c:var(--orange)"><b>Rigidity</b><span>Cognitive and behavioural</span></a>
+    <a href="#sex" style="--c:var(--purple)"><b>Sex differences</b><span>Masking, late diagnosis</span></a>
+    <a href="#comorb" style="--c:var(--red)"><b>Comorbidities</b><span>Anxiety, depression</span></a>
+  </div>
+</section>
+
+<section id="why" class="reveal">
+  <h2>Why patients reach a psychiatrist</h2>
+  <p class="lead">Psychiatric illness is more prevalent in ASD than in the general population, so referral is common at every age.</p>
+  <div class="grid">
+    <div class="card" style="--c:var(--blue)"><h3><span class="dot"></span>Reasons for referral</h3>
+      <ul><li>Higher rates of psychiatric problems than typically developing (TD) children</li><li>Comorbid illness: depression, anxiety, OCD, ADHD, bipolar spectrum, borderline personality disorder, substance use, impulse-control disorders, behavioural addictions (especially internet addiction)</li></ul></div>
+    <div class="card" style="--c:var(--red)"><h3><span class="dot"></span>Negative outcomes</h3>
+      <ul><li>Emergency department visits</li><li>Psychiatric hospitalisation</li><li>Suicidality, suicide attempts and deaths by suicide</li><li>Often driven by <b>untreated comorbidity</b></li></ul></div>
+    <div class="card" style="--c:var(--orange)"><h3><span class="dot"></span>Cost across the lifespan</h3>
+      <p>High health care expenditure with greater use of outpatient and inpatient psychiatric and medical services, plus heavy support and resource needs.</p></div>
+  </div>
+  <div class="hy"><b>High yield:</b> <p>The chapter covers psychiatric workup, medical workup, continued medication management, emergency department care, inpatient care and geriatric psychiatry in ASD.</p></div>
+</section>
+
+<section id="start" class="reveal">
+  <h2>Starting the assessment</h2>
+  <p class="lead">Step one is always the chief complaint. Then prioritise target symptoms for treatment.</p>
+  <div class="grid">
+    <div class="card" style="--c:var(--blue)"><h3>Core domains (DSM-5)</h3>
+      <p><span class="tag">1</span>Persistent deficits in <b>social communication and social interaction</b> across multiple contexts</p>
+      <p><span class="tag">2</span><b>Restricted, repetitive</b> patterns of behaviour, interests or activities</p>
+      <p style="color:var(--sub);font-size:14px">AACAP: all child psychiatric assessments should routinely ask about ASD symptoms.</p></div>
+    <div class="card" style="--c:var(--red)"><h3>What families actually bring</h3>
+      <p>Associated symptoms outside the core domains:</p>
+      <span class="tag" style="--c:var(--red)">Aggression</span><span class="tag" style="--c:var(--red)">Irritability</span><span class="tag" style="--c:var(--red)">Self-injury</span><span class="tag" style="--c:var(--red)">Hyperactivity</span>
+      <ul><li>Aggression: hitting, biting, pinching (caregivers and others)</li><li>SIB: head banging, biting, scratching</li></ul></div>
+    <div class="card" style="--c:var(--teal)"><h3>Medical mimics</h3>
+      <p>Gastrointestinal, cardiac, endocrine, sleep, autoimmune and infections.</p>
+      <p><b>Because of ASD, these can present as severe behavioural exacerbation.</b></p></div>
+  </div>
+  <div class="hy"><b>Exam tip:</b> <p>A sudden behavioural change in a nonverbal child with ASD should prompt a medical cause search (pain, GI, sleep, infection) before labelling it psychiatric.</p></div>
+</section>
+
+<section id="course" class="reveal">
+  <h2>Age at presentation and course</h2>
+  <p class="lead">Presentation shifts with development and with intellectual level.</p>
+  <div class="timeline">
+    <div class="card" style="--c:var(--green)"><h3>Preschool</h3><ul><li>Parents worry about language delay, inconsistent responsiveness, "is the child deaf?"</li><li>Absent or delayed speech, little interest in others</li><li>Prefers objects: lining up, peering, holding items to ears</li><li>Parallel play, not collaborative</li><li>Distress with routine change (e.g. detour) leads to tantrums and SIB</li></ul></div>
+    <div class="card" style="--c:var(--orange)"><h3>School age</h3><ul><li>Externalising behaviours usually persist even as social and communication skills improve</li><li>Intellectual disability or persistent nonverbal status means more behavioural problems</li></ul></div>
+    <div class="card" style="--c:var(--purple)"><h3>Adolescence and adulthood</h3><ul><li>Social demands rise, so the gap between higher and lower functioning widens</li><li>Higher functioning: insight plus social skill deficits leads to <b>anxiety and depression</b></li><li>Lower functioning: lifelong intensive support</li></ul></div>
+  </div>
+  <div class="grid" style="margin-top:14px">
+    <div class="card" style="--c:var(--green)"><h3>Better prognosis predictors</h3><span class="tag" style="--c:var(--green)">Communicative speech before age 5</span><span class="tag" style="--c:var(--green)">Higher cognitive ability</span><span class="tag" style="--c:var(--green)">Early intervention</span><p style="margin-top:8px">Refer for early intervention as soon as possible after diagnosis.</p></div>
+    <div class="card" style="--c:var(--blue)"><h3>DSM-5 timing and impact</h3><ul><li>Symptoms present in the <b>early developmental period</b></li><li>May become apparent later when demands exceed capacity, or be hidden by <b>masking</b> and compensatory strategies</li><li>Must cause clinically significant impairment</li></ul></div>
+  </div>
+</section>
+
+<section id="social" class="reveal">
+  <h2>Social communication and interaction</h2>
+  <p class="lead">Expressive and receptive deficits feed into relationship difficulty and secondary anxiety.</p>
+  <div class="seg" role="tablist" data-seg>
+    <button class="on" data-p="p1">Expressive</button><button data-p="p2">Receptive</button><button data-p="p3">Social impact</button>
+  </div>
+  <div class="pane on" id="p1"><div class="grid">
+    <div class="card"><h3>Eye contact</h3><p>Most notable feature. Usually <b>diminished</b> contact, unlike the gaze aversion of anxiety disorders. One of the earliest signs.</p></div>
+    <div class="card"><h3>Facial expression</h3><p>Atypical, idiosyncratic, odd. TD people misread them. Sadness and anger are easier to read than happiness.</p></div>
+    <div class="card"><h3>Voice (prosody)</h3><p>Monotonous, flat, sing-songy, machine-like, pedantic, exaggerated or inappropriate.</p></div>
+    <div class="card"><h3>Gestures</h3><p>Less varied and less frequent, with fewer <b>deictic (pointing)</b> gestures. Absent protodeclarative pointing is an early sign. Verbal and nonverbal output is poorly integrated.</p></div></div></div>
+  <div class="pane" id="p2"><div class="grid">
+    <div class="card"><h3>Reading others</h3><p>Difficulty with faces, gestures and emotion leads to impaired reciprocal conversation, reduced sharing of interests and emotions, and failure to initiate or respond.</p></div>
+    <div class="card"><h3>Language link</h3><p>Trouble interpreting intentions and emotions is tied to language delay. Higher-functioning adolescents and adults struggle with <b>figurative language</b>.</p></div>
+    <div class="card"><h3>Conversation</h3><p>Sporadic initiations, little new information, short responses, and delayed question-asking.</p></div></div></div>
+  <div class="pane" id="p3"><div class="grid">
+    <div class="card"><h3>Peers</h3><p>Difficulty forming relationships, apparent lack of interest, and no make-believe play in childhood.</p></div>
+    <div class="card" style="--c:var(--orange)"><h3>Secondary problems</h3><p>Negative judgments from others lead to <b>social withdrawal and social anxiety</b>. These can mask ASD but are usually comorbid.</p></div></div></div>
+</section>
+
+<section id="rrb" class="reveal">
+  <h2>Restricted and repetitive behaviours (RRBs)</h2>
+  <p class="lead">Core feature, but also seen in typical development (ages 2–7), OCD, schizophrenia, Tourette’s and other developmental disorders.</p>
+  <div class="grid">
+    <div class="card" style="--c:var(--teal)"><h3><span class="dot"></span>Lower order → RMB</h3>
+      <p><b>Repetitive motor behaviours.</b> Seek reward through stimulation.</p>
+      <ul><li>Hand-flapping, body rocking, spinning objects, lining up toys</li><li>Echolalia, idiosyncratic phrases</li><li>SIB, dyskinesias, tics</li><li>Sensory hyper- or hyporeactivity: staring at lights, sniffing, rubbing, aversion to textures and sounds</li></ul>
+      <p style="color:var(--sub);font-size:14px">More common in <b>younger</b>, <b>lower functioning</b> (lower nonverbal IQ) individuals.</p></div>
+    <div class="card" style="--c:var(--purple)"><h3><span class="dot"></span>Higher order → IS</h3>
+      <p><b>Insistence on sameness.</b> Relieve and reduce discomfort.</p>
+      <ul><li>Extreme distress at change; same food, route or greeting</li><li>Rigid black-and-white, literal thinking</li><li>Cleaning, checking, counting (overlaps with OCD)</li><li>Restricted interests, e.g. memorising train models and schedules</li></ul>
+      <p style="color:var(--sub);font-size:14px">More common in <b>older</b>, <b>higher functioning</b> individuals. Positively linked to full-scale IQ and age.</p></div>
+  </div>
+  <details><summary>Subtype models and why they matter</summary><div class="body">
+    <ul><li>Two-factor structure is best supported: <b>RMB</b> and <b>IS</b>. Some studies report 3–6 subtypes, probably because measures and samples vary.</li><li>A proposed third factor separates <b>circumscribed interests</b> from IS.</li><li>RMB peaks in early childhood (neuromuscular maturation). IS lowers stress by reducing unpredictability.</li><li>If excessive or persistent, IS limits novel exposure, social development and flexibility. Uncontrolled RMB interferes with learning and relationships.</li><li>Some RRBs help with emotional and arousal regulation, so not every RRB needs treatment.</li><li>Elevated infant scores on the Repetitive and Stereotyped Movements Scale correlate with later ASD diagnosis.</li></ul></div></details>
+</section>
+
+<section id="rigid" class="reveal">
+  <h2>Rigidity</h2>
+  <p class="lead">The source of the protest behaviour that so often brings patients to clinic.</p>
+  <div class="grid">
+    <div class="card" style="--c:var(--blue)"><h3>Cognitive rigidity</h3><ul><li>Hard to shift topics, perspective or strategy</li><li>Concrete thinking, repetitive questioning, mental rituals</li><li>Treats rules as absolute</li></ul><p style="color:var(--sub);font-size:14px">Internal, so best captured by executive function tasks (Wisconsin Card Sorting Task) and informants.</p></div>
+    <div class="card" style="--c:var(--orange)"><h3>Behavioural rigidity</h3><ul><li>Trouble with transitions and novelty</li><li>Needs routine, same dinner at same time</li><li>Hoarding or collecting</li></ul><p style="color:var(--sub);font-size:14px">Easier to observe: informant report plus direct observation.</p></div>
+    <div class="card" style="--c:var(--red)"><h3>Protest and disruption</h3><p>Tantrums, aggression, irritability, SIB. Measured with <b>MERS-R</b> (Montefiore-Einstein Rigidity Scale–Revised).</p></div>
+  </div>
+  <div class="hy"><b>Treatment link:</b>
+    <p>Only two FDA-approved drugs, <b>aripiprazole and risperidone</b>, mainly improve <b>irritability</b>, which is the protest domain. The text argues targeting the rigidity itself would work better.</p>
+    <p>IS is strongly tied to <b>anxiety and low social motivation</b>. CBT for anxiety and inflexibility can raise social motivation. Social skills training lowers RRBs, and flexibility-focused executive function training improves social skills.</p></div>
+</section>
+
+<section id="sex" class="reveal">
+  <h2>Sex differences</h2>
+  <p class="lead">Subtle, but important for assessment and treatment planning.</p>
+  <div class="grid">
+    <div class="card"><h3>Core profile</h3><p>Adolescent males and females have broadly similar phenotypes and severity. Instruments were built on male presentations.</p></div>
+    <div class="card" style="--c:var(--purple)"><h3>Compare with the right group</h3><p>Compare females with <b>TD age-matched females</b>. Social expectations are higher for TD girls, so the same impairment may be relatively larger.</p></div>
+    <div class="card" style="--c:var(--teal)"><h3>Masking</h3><ul><li>More socially acceptable restricted interests</li><li>Better play and imaginative skills</li><li>RRBs may be subtler</li></ul></div>
+    <div class="card" style="--c:var(--red)"><h3>Late diagnosis</h3><ul><li>Need more severe disruptive behaviour to be diagnosed (implicit bias)</li><li>Impairment grows with age</li><li>Depression or anxiety may appear as the <b>primary</b> diagnosis</li></ul></div>
+  </div>
+  <p style="color:var(--sub);font-size:14px;margin-top:10px">Gender identity and cultural, ethnic and racial considerations are covered in Chapters 4 and 5.</p>
+</section>
+
+<section id="comorb" class="reveal">
+  <h2>Comorbidities</h2>
+  <p class="lead">Associated with greater severity and functional loss. Suicide attempts and deaths are higher, so always screen.</p>
+  <div class="card bars" style="--c:var(--orange)"><h3>Anxiety disorders</h3>
+    <div class="row"><span>Prevalence range</span><div class="track"><div class="fill" data-w="84" style="--c:var(--orange)"></div></div><b>11–84%</b></div>
+    <div class="row"><span>Significant fear</span><div class="track"><div class="fill" data-w="70" style="--c:var(--blue)"></div></div><b>~70%</b></div>
+    <div class="row"><span>Unusual phobia</span><div class="track"><div class="fill" data-w="40" style="--c:var(--purple)"></div></div><b>~40%</b></div>
+    <ul><li>More likely in higher-functioning patients without intellectual disability (greater social awareness and exposure)</li><li>Specific phobias (machinery to food), sensory sensitivity and repetitive behaviours overlap with and worsen anxiety. RRB severity predicts anxiety level.</li></ul></div>
+  <div class="card" style="--c:var(--blue);margin-top:14px"><h3>Depression</h3>
+    <p>Point prevalence in children and adolescents with ASD: <b>0.9% to 29%</b>, depending on age range and sampling. Repeated social failure can drive both anxiety and depression. Females carry higher internalising risk.</p></div>
+</section>
+
+<section id="scales" class="reveal">
+  <h2>Assessment tools at a glance</h2>
+  <div class="tablew"><table>
+    <tr><th>Domain</th><th>Scale</th></tr>
+    <tr><td>Social communication</td><td>Social Responsiveness Scale–2, Social Communication Questionnaire, ABC Social Withdrawal, Vineland-3 (vs age norms)</td></tr>
+    <tr><td>RRBs</td><td>Repetitive Behavior Scale–Revised, CY-BOCS modified for pervasive developmental disorders</td></tr>
+    <tr><td>Rigidity</td><td>MERS-R, Wisconsin Card Sorting Task (cognitive)</td></tr>
+    <tr><td>Infant RRB</td><td>Repetitive and Stereotyped Movements Scale</td></tr>
+  </table></div>
+</section>
+
+<section id="revise" class="reveal">
+  <h2>Revise</h2>
+  <p class="lead">Tap a card to flip it. Turn on recall mode to blur answers in the notes above and reveal them by tapping.</p>
+  <button class="pill" id="recall">Recall mode: off</button>
+  <div class="fc-wrap" style="margin-top:16px" id="cards"></div>
+</section>
+</main>
+<footer>Study notes summarised from the supplied textbook pages. Verify clinical decisions against current guidelines.</footer>
+
+<script>
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const root=document.documentElement;
+try{const t=localStorage.getItem('asdtheme');if(t)root.dataset.theme=t}catch(e){}
+$('#theme').onclick=()=>{const dark=root.dataset.theme?root.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches;
+  root.dataset.theme=dark?'light':'dark';try{localStorage.setItem('asdtheme',root.dataset.theme)}catch(e){}};
+/* progress bar + active nav */
+const bar=$('#bar'),links=$$('#links a');
+let tick=false;addEventListener('scroll',()=>{if(tick)return;tick=true;requestAnimationFrame(()=>{const h=document.documentElement;bar.style.transform='scaleX('+(h.scrollTop/(h.scrollHeight-h.clientHeight||1))+')';tick=false})},{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');
+  $$('.fill',e.target).forEach(f=>f.style.width=f.dataset.w+'%');}}),{threshold:.12});
+$$('.reveal').forEach(s=>io.observe(s));
+const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id));
+  const a=$('#links a.on');if(a){const n=$('#links');n.scrollLeft=a.offsetLeft-n.clientWidth/2+a.offsetWidth/2}}}),{rootMargin:'-40% 0px -55% 0px'});
+$$('main section').forEach(s=>so.observe(s));
+/* counters */
+$$('[data-n]').forEach(el=>{const n=+el.dataset.n,s=el.dataset.s||'';let i=0;const t=setInterval(()=>{i+=Math.ceil(n/30);if(i>=n){i=n;clearInterval(t)}el.textContent=i+s},30)});
+/* segmented tabs */
+$$('[data-seg]').forEach(g=>g.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+  $$('button',g).forEach(x=>x.classList.toggle('on',x===b));
+  const sec=g.parentElement;$$('.pane',sec).forEach(p=>p.classList.toggle('on',p.id===b.dataset.p))}));
+/* flashcards */
+const Q=[["Chief complaint","What is step one of the psychiatric assessment in ASD?"],
+["Which DSM-5 core domains define ASD?","Social communication/interaction deficits and restricted, repetitive behaviours, interests or activities."],
+["Eye contact in ASD vs anxiety","ASD: diminished eye contact. Anxiety: gaze aversion."],
+["Lower-order RRBs (RMB)","Motor stereotypies, SIB, sensory behaviours. Younger, lower nonverbal IQ. Seek stimulation reward."],
+["Higher-order RRBs (IS)","Insistence on sameness, rituals, restricted interests. Older, higher IQ. Reduce discomfort."],
+["Cognitive vs behavioural rigidity","Cognitive: inflexible thinking, tested with executive tasks. Behavioural: trouble with transitions and novelty, observable."],
+["FDA-approved drugs in ASD","Aripiprazole and risperidone, mainly for irritability (the protest domain)."],
+["IS is strongly linked to…","Anxiety and reduced social motivation."],
+["Why are females diagnosed late?","Masking, subtler RRBs, better play, social interests; need more severe disruptive behaviour for diagnosis; internalising presentation."],
+["Prognostic predictors","Communicative speech before age 5, higher cognitive ability, early intervention."],
+["Anxiety prevalence in ASD","11–84%; commoner in higher-functioning patients. About 70% report a significant fear."],
+["Depression prevalence in children and adolescents","0.9% to 29%, depending on age and sampling."]];
+$('#cards').innerHTML=Q.map(([q,a])=>`<button class="fc"><div><span>${q}</span><span>${a}</span></div></button>`).join('');
+$('#cards').addEventListener('click',e=>{const c=e.target.closest('.fc');if(c)c.classList.toggle('flip')});
+/* keyword highlighting */
+(()=>{const K=['Wisconsin Card Sorting Task','insistence on sameness','figurative language','Montefiore-Einstein','aripiprazole','risperidone','irritability','echolalia','deictic','prosody','masking','DSM-5','AACAP','MERS-R','Vineland-3','CY-BOCS','RRBs','RMB','SIB','OCD','ADHD','TD'];
+ const re=new RegExp('(?<![A-Za-z])('+K.join('|')+')(?![A-Za-z])','g');
+ const w=document.createTreeWalker($('main'),NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest('b,.kw,button,#revise,h2,h3,th,.map,.tag,.stat')?NodeFilter.FILTER_REJECT:(re.lastIndex=0,re.test(n.nodeValue)?NodeFilter.FILTER_ACCEPT:NodeFilter.FILTER_REJECT)});
+ const L=[];while(w.nextNode())L.push(w.currentNode);
+ L.forEach(n=>{const s=document.createElement('span');s.innerHTML=n.nodeValue.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(re,'<span class="kw">$1</span>');n.replaceWith(...s.childNodes)});})();
+$('#hl').onclick=e=>{const off=document.body.classList.toggle('nohl');e.currentTarget.setAttribute('aria-pressed',!off);e.currentTarget.classList.toggle('active',!off)};$('#hl').classList.add('active');
+$$('#links a,.map a').forEach(a=>a.addEventListener('click',e=>{const t=$(a.getAttribute('href'));if(!t)return;e.preventDefault();scrollTo({top:t.getBoundingClientRect().top+scrollY-64,behavior:'smooth'})}));
+/* recall mode */
+const rc=$('#recall');
+rc.onclick=()=>{const on=document.body.classList.toggle('recall');rc.classList.toggle('active',on);rc.textContent='Recall mode: '+(on?'on':'off');
+  $$('main .card p, main .card li, main .hy p').forEach(el=>el.classList.toggle('rc',on&&!el.closest('#revise')));
+  if(!on)$$('.rc').forEach(x=>x.classList.remove('rc','show'))};
+document.addEventListener('click',e=>{const el=e.target.closest('.rc');if(el)el.classList.add('show')});
+</script>
+</body>
+</html>

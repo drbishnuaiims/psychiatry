@@ -122,5 +122,27 @@ window.BOOKS = [
     "file": "books/textbook-clinical-pharmacology/parkinsonism-cards.html"
    }
   ]
+ },
+ {
+  "id": "textbook-of-autism-spectrum-disorder",
+  "title": "Textbook of autism spectrum disorder",
+  "chapters": [
+   {
+    "title": "ASD Comorbidities and Associated Symptoms – Visual Notes",
+    "file": "books/textbook-of-autism-spectrum-disorder/ASD%20Comorbidities%20and%20Associated%20Symptoms%20%E2%80%93%20Visual%20Notes.html"
+   },
+   {
+    "title": "ASD Pediatric and Neurological Assessment – Visual Notes",
+    "file": "books/textbook-of-autism-spectrum-disorder/ASD%20Pediatric%20and%20Neurological%20Assessment%20%E2%80%93%20Visual%20Notes.html"
+   },
+   {
+    "title": "ASD Psychiatric Treatments – Visual Notes",
+    "file": "books/textbook-of-autism-spectrum-disorder/ASD%20Psychiatric%20Treatments%20%E2%80%93%20Visual%20Notes.html"
+   },
+   {
+    "title": "Psychiatric Assessment of ASD – Visual Notes",
+    "file": "books/textbook-of-autism-spectrum-disorder/Psychiatric%20Assessment%20of%20ASD%20%E2%80%93%20Visual%20Notes.html"
+   }
+  ]
  }
 ];

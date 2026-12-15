@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ASD Psychiatric Treatments – Visual Notes</title>
+<meta name="claude:search" content="Visual revision notes on psychiatric drug treatment in autism spectrum disorder: SSRIs, atypical antipsychotics, anticonvulsants, stimulants, oxytocin and vasopressin, anti-inflammatory, glutamatergic agents, bumetanide, cannabinoids and TMS, with a verdict scoreboard and flashcards.">
+<style>
+:root{
+  --bg:#f5f5f7;--card:#fff;--text:#1d1d1f;--sub:#6e6e73;--line:#d2d2d7;
+  --blue:#0071e3;--green:#34c759;--orange:#ff9500;--red:#ff3b30;--purple:#af52de;--teal:#30b0c7;--pink:#ff2d55;
+  --glass:rgba(245,245,247,.86);--shadow:0 4px 24px rgba(0,0,0,.06);
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#000;--card:#1c1c1e;--text:#f5f5f7;--sub:#98989d;--line:#38383a;--blue:#2997ff;--glass:rgba(0,0,0,.86);--shadow:none}}
+:root[data-theme="dark"]{--bg:#000;--card:#1c1c1e;--text:#f5f5f7;--sub:#98989d;--line:#38383a;--blue:#2997ff;--glass:rgba(0,0,0,.86);--shadow:none}
+*{box-sizing:border-box}
+html{scroll-padding-top:calc(72px + env(safe-area-inset-top,0px));-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Helvetica,Arial,sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:var(--glass);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);transform:translateZ(0);border-bottom:1px solid var(--line)}
+.nav-in{max-width:1000px;margin:auto;display:flex;align-items:center;gap:6px;padding:10px 16px;overflow-x:auto;scrollbar-width:none}
+.nav-in::-webkit-scrollbar{display:none}
+.nav-in b{font-weight:600;font-size:14px;margin-right:10px;white-space:nowrap;background:none!important}
+.nav-in a{color:var(--sub);text-decoration:none;font-size:13px;padding:6px 12px;border-radius:980px;white-space:nowrap;transition:background .25s,color .25s}
+.nav-in a.on{background:var(--text);color:var(--bg)}
+#bar{position:absolute;left:0;bottom:-1px;height:2px;width:100%;background:var(--blue);transform:scaleX(0);transform-origin:0 50%;will-change:transform}
+button{font:inherit;cursor:pointer}
+.pill{border:0;background:var(--card);color:var(--text);padding:6px 14px;border-radius:980px;font-size:13px;box-shadow:var(--shadow);white-space:nowrap}
+.pill:first-of-type{margin-left:auto}
+.pill.active{background:var(--blue);color:#fff}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px;border-radius:8px}
+header{text-align:center;padding:72px 20px 48px;max-width:860px;margin:auto}
+h1{font-size:clamp(34px,7vw,62px);line-height:1.05;letter-spacing:-.03em;font-weight:700;margin:0 0 14px;background:linear-gradient(90deg,var(--pink),var(--purple),var(--blue));-webkit-background-clip:text;background-clip:text;color:transparent}
+header p{font-size:clamp(17px,2.4vw,22px);color:var(--sub);margin:0 auto;max-width:640px}
+.hero-stats{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:32px}
+.stat{background:var(--card);border-radius:20px;padding:14px 20px;box-shadow:var(--shadow);min-width:130px}
+.stat b{display:block;font-size:26px;letter-spacing:-.02em;background:none!important}.stat span{font-size:13px;color:var(--sub)}
+main{max-width:1000px;margin:auto;padding:0 16px 80px}
+section{margin:56px 0}
+h2{font-size:clamp(28px,4.5vw,40px);letter-spacing:-.025em;margin:0 0 6px;line-height:1.1}
+.lead{color:var(--sub);font-size:18px;margin:0 0 22px;max-width:700px}
+h3{font-size:20px;margin:0 0 8px;letter-spacing:-.01em}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(270px,1fr))}
+.card{background:var(--card);border-radius:22px;padding:22px;box-shadow:var(--shadow);transition:transform .3s,box-shadow .3s}
+@media (hover:hover){.card:hover{transform:translateY(-3px);box-shadow:0 10px 30px rgba(0,0,0,.12)}}
+.card p,.card li{font-size:15.5px;margin:4px 0}.card ul{padding-left:18px;margin:6px 0}
+.note{color:var(--sub);font-size:14px!important}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:8px;background:var(--c,var(--blue))}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:3px 10px;border-radius:980px;background:color-mix(in srgb,var(--c,var(--blue)) 15%,transparent);color:var(--c,var(--blue));margin:2px 4px 2px 0}
+.hy{background:linear-gradient(135deg,#0a84ff22,#af52de22);border:1px solid color-mix(in srgb,var(--purple) 35%,transparent);border-radius:22px;padding:18px 22px;margin-top:14px}
+.hy p{margin:4px 0;font-size:15.5px}.hy b:first-child{color:var(--purple)}
+.warn{background:linear-gradient(135deg,#ff3b3022,#ff950022);border-color:color-mix(in srgb,var(--red) 40%,transparent)}
+.warn b:first-child{color:var(--red)}
+b{font-weight:600}
+.card b,.hy b,details b{--hl:var(--c,#ffd60a);background:linear-gradient(color-mix(in srgb,var(--hl) 28%,transparent),color-mix(in srgb,var(--hl) 28%,transparent)) no-repeat 0 0/0% 100%;transition:background-size .9s .35s ease;-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:0 2px}
+.in b{background-size:100% 100%}
+.hy b:first-child{background:none}
+.kw{font-weight:600;color:var(--blue);background:color-mix(in srgb,var(--blue) 12%,transparent);padding:1px 7px;border-radius:7px}
+.nohl b,.nohl .kw{background:none!important;color:inherit;padding:0}
+.reveal{opacity:0;transform:translate3d(0,16px,0);transition:opacity .6s ease-out,transform .6s ease-out}
+.reveal.in{opacity:1;transform:none}
+details{background:var(--card);border-radius:18px;padding:0 20px;margin:10px 0;box-shadow:var(--shadow)}
+summary{list-style:none;cursor:pointer;padding:16px 0;font-weight:600;display:flex;justify-content:space-between;align-items:center;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:24px;font-weight:300;color:var(--blue);transition:transform .3s}
+details[open] summary::after{transform:rotate(45deg)}
+details .body{padding:0 0 16px;font-size:15.5px;animation:drop .35s ease}
+@keyframes drop{from{opacity:0;transform:translateY(-6px)}}
+.seg{display:inline-flex;background:color-mix(in srgb,var(--sub) 18%,transparent);border-radius:12px;padding:3px;margin-bottom:16px;flex-wrap:wrap}
+.seg button{border:0;background:none;color:var(--text);padding:7px 16px;border-radius:9px;font-size:14px;transition:.25s}
+.seg button.on{background:var(--card);box-shadow:0 2px 8px rgba(0,0,0,.15);font-weight:600}
+.pane{display:none}.pane.on{display:block;animation:drop .4s ease}
+.bars .row{display:grid;grid-template-columns:150px 1fr 70px;align-items:center;gap:10px;margin:10px 0;font-size:14px}
+.track{height:12px;border-radius:9px;background:color-mix(in srgb,var(--sub) 20%,transparent);overflow:hidden}
+.fill{height:100%;width:0;border-radius:9px;background:var(--c,var(--blue));transition:width 1.3s cubic-bezier(.2,.7,.2,1)}
+.tablew{overflow-x:auto;border-radius:18px;background:var(--card);box-shadow:var(--shadow)}
+table{border-collapse:collapse;width:100%;min-width:600px;font-size:14.5px}
+th,td{text-align:left;padding:12px 16px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;color:var(--sub);font-weight:600}tr:last-child td{border:0}
+.map{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.map a{display:block;text-decoration:none;color:var(--text);background:var(--card);border-radius:18px;padding:16px;box-shadow:var(--shadow);border-top:4px solid var(--c);font-size:14px}
+.map a b{display:block;font-size:16px;margin-bottom:2px}.map a span{color:var(--sub)}
+.tri{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));counter-reset:s}
+.tri .card{border-top:4px solid var(--c)}
+.tri .card::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--c);color:#fff;font-weight:700;margin-bottom:10px}
+.fc-wrap{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.fc{perspective:900px;height:180px;border:0;background:none;padding:0;text-align:left}
+.fc div{position:relative;width:100%;height:100%;transition:transform .6s cubic-bezier(.2,.7,.2,1);transform-style:preserve-3d}
+.fc.flip div{transform:rotateY(180deg)}
+.fc span{position:absolute;inset:0;-webkit-backface-visibility:hidden;backface-visibility:hidden;border-radius:22px;padding:20px;display:flex;align-items:center;font-size:16px;background:var(--card);color:var(--text);box-shadow:var(--shadow)}
+.fc span:last-child{transform:rotateY(180deg);background:var(--blue);color:#fff;font-size:15px}
+.recall .rc{filter:blur(7px);cursor:pointer;transition:filter .3s;user-select:none}
+.recall .rc.show{filter:none}
+footer{text-align:center;color:var(--sub);font-size:13px;padding:30px 20px 60px}
+@media (max-width:560px){.bars .row{grid-template-columns:105px 1fr 56px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+.vt{display:inline-block;font-size:12px;font-weight:700;padding:3px 10px;border-radius:980px;background:color-mix(in srgb,var(--c) 16%,transparent);color:var(--c);margin:2px 4px 2px 0;white-space:nowrap}
+.card.drug{border-left:6px solid var(--c)}.card.drug h3{margin-bottom:4px}
+h2 .dot{width:14px;height:14px}
+#flt{position:sticky;top:calc(58px + env(safe-area-inset-top,0px));z-index:40;margin-top:40px}
+</style>
+</head>
+<body>
+<nav>
+  <div class="nav-in" id="links">
+    <b>Psychiatric treatments</b>
+    <a href="#prin">Principles</a><a href="#sym">By symptom</a><a href="#ssri">SSRIs</a><a href="#apa">Antipsychotics</a><a href="#acv">Anticonvulsants</a><a href="#stim">ADHD drugs</a><a href="#oxy">Oxytocin &amp; vasopressin</a><a href="#inf">Anti-inflammatory</a><a href="#glu">Glutamatergic</a><a href="#oth">Others</a><a href="#score">Scoreboard</a><a href="#nums">Numbers</a><a href="#revise">Revise</a>
+    <button class="pill" id="hl" aria-pressed="true">Highlights</button><button class="pill" id="theme" aria-label="Toggle light or dark mode">Theme</button>
+  </div>
+  <div id="bar"></div>
+</nav>
+
+<header>
+  <h1>Psychiatric treatments in ASD</h1>
+  <p>Every drug class, trial and verdict, with Table 2–1 built in. Source: Textbook of Autism Spectrum Disorders, 2nd ed., pp. 57–67.</p>
+  <div class="hero-stats">
+    <div class="stat"><b data-n="2" data-s="">0</b><span>FDA-approved drugs, for irritability</span></div>
+    <div class="stat"><b data-n="0" data-s="">0</b><span>approved for core ASD symptoms</span></div>
+    <div class="stat"><b data-n="50" data-s="%">0</b><span>methylphenidate response rate</span></div>
+    <div class="stat"><b data-n="5" data-s="%">0</b><span>placebo response, high-irritability citalopram group</span></div>
+  </div>
+</header>
+
+<main>
+<section id="map" class="reveal">
+  <h2>The big picture</h2>
+  <p class="lead">Eight drug families plus neuromodulation. Each drug carries a verdict chip. Tap a block to jump.</p>
+  <div class="map" id="mapg"></div>
+  <div class="card" style="margin-top:14px;--c:var(--blue)"><h3>Verdict key</h3>
+    <span class="vt" style="--c:var(--green)">FDA approved</span> <span class="vt" style="--c:var(--teal)">Positive</span> <span class="vt" style="--c:var(--orange)">Mixed</span> <span class="vt" style="--c:var(--red)">Failed</span> <span class="vt" style="--c:var(--purple)">Unproven</span>
+    <p class="note">Verdicts are my summary of the trial results the chapter describes, not the textbook’s own labels.</p></div>
+</section>
+
+<section id="prin" class="reveal">
+  <h2>Principles</h2>
+  <div class="grid">
+    <div class="card" style="--c:var(--red)"><h3><span class="dot"></span>No core-symptom drug</h3><ul><li>Nothing is approved for <b>core ASD symptoms</b></li><li>Drugs manage <b>comorbid behaviours</b>: irritability, hyperactivity, aggression, impulsivity, anxiety, affective symptoms</li></ul></div>
+    <div class="card" style="--c:var(--green)"><h3><span class="dot"></span>On the horizon</h3><ul><li><b>Oxytocin- and vasopressin-related</b> drugs aim at social communication and repetitive behaviours</li><li>Selected for the mechanism, personalised where possible</li></ul></div>
+    <div class="card" style="--c:var(--blue)"><h3><span class="dot"></span>Evidence base</h3><ul><li>The review leans on <b>randomised, double-blind, placebo-controlled</b> trials</li><li>Recurring problems: <b>small samples</b> and <b>high placebo response</b></li></ul></div>
+  </div>
+  <div class="hy"><p><b>Why treat disruptive behaviour?</b> Reducing it lets children join in and benefit from <b>behavioural and educational interventions</b>, even though the drugs do not improve core symptoms.</p></div>
+</section>
+
+<section id="sym" class="reveal">
+  <h2>Pick by symptom</h2>
+  <p class="lead">From Table 2–1: the target each drug family is used for.</p>
+  <div class="tablew"><table>
+    <tr><th>Target symptom</th><th>Drugs used</th></tr>
+    <tr><td><b>Repetitive behaviours, anxiety</b></td><td>SSRIs; TSO; NAC; dextromethorphan; cannabinoids; TMS. Memantine failed</td></tr>
+    <tr><td><b>Irritability, aggression, SIB</b></td><td>Risperidone, aripiprazole (approved); lurasidone; valproate; NAC; CBD</td></tr>
+    <tr><td><b>Attention, hyperactivity, impulsivity</b></td><td>Methylphenidate, amphetamine, guanfacine, clonidine, amantadine</td></tr>
+    <tr><td><b>Social communication</b></td><td>Oxytocin, vasopressin, balovaptan (failed), R-baclofen, bumetanide, CBD, TMS</td></tr>
+    <tr><td><b>Seizures plus mood instability</b></td><td>Valproate, lamotrigine, levetiracetam; CBD for resistant epilepsy</td></tr>
+    <tr><td><b>Sleep</b></td><td>Clonidine (off-label)</td></tr>
+  </table></div>
+</section>
+
+<div class="fltbar" style="max-width:1000px;margin:0 auto;padding:0 16px"><div class="seg" id="flt">
+  <button class="on" data-f="all">All</button><button data-f="approved">Approved</button><button data-f="positive">Positive</button><button data-f="mixed">Mixed</button><button data-f="negative">Failed</button><button data-f="open">Unproven</button></div></div>
+<div id="classes"></div>
+
+<section id="score" class="reveal">
+  <h2>Scoreboard</h2>
+  <p class="lead">Every drug, sorted by verdict.</p>
+  <div class="tablew"><table id="sb"><tr><th>Verdict</th><th>Drug</th><th>Evidence in one line</th></tr></table></div>
+</section>
+
+<section id="nums" class="reveal">
+  <h2>Numbers to memorise</h2>
+  <div class="tablew"><table>
+    <tr><th>Fact</th><th>Number</th></tr>
+    <tr><td>Risperidone FDA approval (first)</td><td><b>2006</b>, from the RUPP trial (2002)</td></tr>
+    <tr><td>Aripiprazole FDA approval</td><td><b>2009</b>, two 8-week trials</td></tr>
+    <tr><td>Fluoxetine trials</td><td>n=39 crossover (8 wk); n=158 ACTN (14 wk); adults 12 wk; 16 wk RCT</td></tr>
+    <tr><td>Citalopram STAART trial</td><td>n=149, 12 wk; placebo response <b>5%</b> (high irritability) vs <b>50%</b> overall</td></tr>
+    <tr><td>Escitalopram dosing</td><td>Start <b>2.5 mg/day</b>, max <b>20 mg/day</b>; n=58 open-label</td></tr>
+    <tr><td>Lurasidone doses</td><td><b>20 and 60 mg/day</b>, 6 wk; 20 mg beat placebo on global improvement</td></tr>
+    <tr><td>Valproate sample sizes</td><td>N=27, 13, 30</td></tr>
+    <tr><td>Levetiracetam trial</td><td>N=20</td></tr>
+    <tr><td>Methylphenidate response</td><td>About <b>50%</b></td></tr>
+    <tr><td>TSO crossover</td><td><b>28 weeks</b>; measure: MERS-R</td></tr>
+    <tr><td>Memantine, NAC trials</td><td>12 weeks each</td></tr>
+  </table></div>
+  <div class="hy warn"><p><b>Conclusion in brief.</b> Evaluate across sources, prioritise target symptoms, and link treatment to brain mechanisms. Comorbid psychiatric disorders must be identified and treated to prevent suicidality and hospitalisation. Higher risk: depression, anxiety, OCD, ADHD, bipolar, BPD, SUDs, impulse-control disorders and behavioural addictions such as internet addiction.</p></div>
+</section>
+
+<section id="revise" class="reveal">
+  <h2>Revise</h2>
+  <p class="lead">Tap a card to flip it. Recall mode blurs the notes so you tap to reveal each point.</p>
+  <button class="pill" id="recall" style="margin-left:0">Recall mode: off</button>
+  <div class="fc-wrap" style="margin-top:16px" id="cards"></div>
+</section>
+</main>
+<footer>Study notes summarised from the supplied textbook pages. Verify clinical decisions against current guidelines.</footer>
+<script>
+const V={approved:['FDA approved','--green'],positive:['Positive','--teal'],mixed:['Mixed','--orange'],negative:['Failed','--red'],open:['Unproven','--purple']};
+const C=[
+['ssri','SSRIs','--blue','Used as in OCD. Generally well tolerated but can <b>activate</b>: impulsivity, hyperactivity, insomnia.','Repetitive behaviours (anxiety)','Activation, GI symptoms, sexual side effects',[
+['Fluoxetine','mixed','Most studied SSRI. Small trials positive, large ACTN trial negative.',['Often used for repetitive behaviours, anxiety, depression, irritability','Hollander 2005: n=39 crossover, low-dose liquid, <b>fewer repetitive behaviours at 8 wk</b>','ACTN: n=158, 14 wk, <b>no difference</b>; high placebo response','Adults: 12 wk, significant reduction. 16-wk RCT: lower OC scores (confounded)','<b>Start low, titrate slowly</b> to limit activation. Meta-analyses positive']],
+['Fluvoxamine','mixed','Adults respond, children do not.',['Adults (12 wk, McDougle 1996): more global-improvement responders','Children (2000): <b>no difference</b>, plus hyperactivity, agitation, aggression','Meta-analysis: moderate effect on RRBs']],
+['Citalopram','negative','STAART n=149: no benefit over placebo.',['12-wk liquid citalopram; no difference in global function or repetitive behaviours','More energy, impulsiveness, hyperactivity, stereotypy, insomnia, poor concentration, diarrhoea','Secondary analysis: <b>high baseline irritability</b> gave placebo response 5% vs 50%, so better separation']],
+['Escitalopram','open','Open-label only; irritability improved.',['10-wk open-label, n=58, ages 5–17; <b>serotonin transporter haplotype</b> shaped response','Improved ABC Irritability; earlier trial (6–17 y) improved CGI-S and other ABC subscales','Dose <b>2.5 to 20 mg/day</b>']]]],
+['apa','Atypical antipsychotics','--red','The effective class for disruptive symptoms: irritability, aggression, destructive behaviour, SIB. <b>They do not improve core symptoms.</b>','Disruptive behaviours','Weight gain, sedation, metabolic symptoms, EPS, raised prolactin',[
+['Risperidone','approved','First approved (2006). Still the most prescribed.',['RUPP multisite RCT (2002): significant fall in irritability','Side effects: weight gain, fatigue, drowsiness, EPS, <b>raised prolactin</b>']],
+['Aripiprazole','approved','Approved 2009 after two 8-week RCTs.',['Marcus 2009 and Owen 2009: less irritable behaviour vs placebo','Side effects: sedation, tremor','Vs risperidone: <b>no prolactin rise</b>, possibly less weight gain']],
+['Lurasidone','negative','Missed primary outcome; 20 mg beat placebo on global scores.',['6-wk RCT, ages 6–17, severe irritability; 20 and 60 mg/day','Minimal weight and metabolic effects','Case reports better, especially after other first-line drugs failed']]]],
+['acv','Anticonvulsants and mood stabilisers','--purple','An alternative to antipsychotics with <b>fewer weight and sedation effects</b>. They can serve double duty for seizures and mood instability, but evidence is inconsistent.','Irritability, seizures, impulsivity','Sedation, rash, raised LFTs, weight gain',[
+['Valproate','mixed','Three RCTs, small, split results.',['Hollander: better <b>irritability</b> (2010) and <b>repetitive behaviours</b> (2006). Hellings 2005: no difference','Sample sizes 27, 13, 30','Consider if antipsychotics are <b>not tolerated, ineffective, or seizures coexist</b>']],
+['Lamotrigine','negative','4-wk RCT; no difference, big placebo response.',['Belsito 2001; placebo response may mask benefit','Well tolerated in practice: <b>start low, go slow</b> to avoid serious rash']],
+['Levetiracetam','negative','One RCT, N=20; no difference.',['Wasserman 2006; small sample; adverse events reported']]]],
+['stim','Stimulants and α-adrenergic agents','--green','For ADHD symptoms in ASD: attention, impulsivity, hyperactivity.','Attention, impulsivity, hyperactivity','Appetite loss, activation, poor sleep, irritability. Stopping α-agents abruptly: rebound hypertension and tachycardia',[
+['Methylphenidate','positive','Works (~50%) but poorly tolerated.',['Effective for ADHD symptoms in children with ASD','Reduced appetite, insomnia, emotional outbursts cause <b>high discontinuation</b>']],
+['Amphetamine','open','No ASD data; treat as in ADHD.',['Efficacy and tolerability unknown in ASD','In ADHD it is <b>second line</b> after methylphenidate; tolerability probably similar in ASD']],
+['Guanfacine','positive','Crossover trial and multisite guanfacine-ER RCT positive.',['Selective α2 agonist; side effects drowsiness, irritability','Guanfacine-ER, 8 wk: caregivers rated less <b>hyperactivity, impulsivity, inattention</b>']],
+['Clonidine','positive','Two small RCTs positive.',['α2 agonist; reduced hyperactivity, inattention, impulsivity','Often used <b>off-label for sleep</b> disturbance']]]],
+['oxy','Oxytocin and vasopressin 1A antagonists','--pink','Neuropeptides for social bonding and social communication. Aim: the <b>core symptom</b>.','Social communication, rigidity','Lack of efficacy in multicentre studies',[
+['Oxytocin','mixed','Small studies positive; phase-2 multicentre failed.',['Single IV doses: improved <b>repetitive behaviours</b> (2003) and <b>affective speech retention</b> (2007) in young high-functioning adults','6 wk intranasal: better social cognition and quality of life (Anagnostou 2012)','Eye gaze, Reading the Mind in the Eyes gains; minimal adverse events','Spanos 2020 phase 2: <b>no separation</b> on primary outcome']],
+['Balovaptan','negative','V1a antagonist; failed in VANILLA, Aviation, Viaduct.',['Thought: V1a overactivity impairs social behaviour. RG7713 (IV) proof-of-mechanism improved emotion recognition and biological motion','VANILLA (adult males, 12 wk): missed primary, but <b>Vineland socialisation and communication</b> improved','Aviation (children) and Viaduct (adults) failed; <b>well tolerated</b>']],
+['Intranasal vasopressin','open','Single-site Stanford trial positive.',['The opposite hypothesis: raise vasopressin','4 wk, children: better social communication, anxiety, repetitive behaviours (Parker 2019)']]]],
+['inf','Anti-inflammatory treatments','--teal','Target immune dysfunction and the gut pathway.','Repetitive behaviours, rigidity','TSO: well tolerated, minimal flatulence, nausea or vomiting',[
+['Trichuris suis ova (TSO)','positive','28-wk crossover: large fall in rigidity and RRBs.',['Immunomodulator used in ulcerative colitis and rheumatoid arthritis','Adults with <b>high-functioning inflammatory ASD</b>','Novel rigidity scale <b>MERS-R</b> showed a large effect; behaves like RBS-R Sameness and Restricted subscales']],
+['CM-AT (pancreatic enzyme)','open','Results unpublished; seems tolerable.',['Enzyme resembling pancreatic digestive enzymes; acts via GI pathways','Still in development']]]],
+['glu','Glutamatergic agents','--orange','Rationale: <b>glutamate/GABA imbalance</b>, too much excitation relative to inhibition.','Repetitive behaviours, cognition, social functioning','Mostly lack of efficacy in multicentre studies',[
+['Memantine','negative','Large RCT negative; adjunct signal only.',['NMDA antagonist (approved for Alzheimer’s); 12 wk, no difference (Hardan 2014)','Risperidone + memantine reduced disruptive behaviour more than risperidone + placebo','Phase-2 trials: high placebo response, good tolerability']],
+['Dextromethorphan / Nuedexta','open','Not superior to placebo; anecdotal benefit.',['Cough-suppressant ingredient (textbook labels it an NMDA agonist; check, as it is usually described as an antagonist)','Woodard 2007 ABAB design: no gain in disruptive behaviour','With quinidine = Nuedexta (pseudobulbar affect); anecdotal gains in <b>repetitive behaviours, flexibility, tantrums</b>','Risk: <b>QT prolongation</b> with quinidine and other QT drugs']],
+['R-baclofen (arbaclofen)','mixed','Minimal gains, well tolerated.',['Selective GABA-B agonist to lower cortical excitation; positive in FXS animal models','Minimal socialisation improvement','Agitation, irritability, fatigue, hyperactivity, insomnia, diarrhoea']],
+['N-acetylcysteine (NAC)','positive','Good tolerability; useful adjunct.',['Hardan 2012, 12 wk: fewer disruptive behaviours','Helps hair pulling, skin picking, repetitive behaviours','Meta-analysis: better hyperactivity, irritability, social awareness; suggested as <b>adjunct</b>','GI symptoms, diarrhoea; some agitation and irritability']]]],
+['oth','Other agents and neuromodulation','--blue','A mixed group: repurposed drugs, cannabinoids, and brain stimulation.','Varied','Varied (see each)',[
+['Amantadine','mixed','Parents saw no change; clinicians did.',['Anti-influenza, weak NMDA antagonist; 4-wk RCT','Clinicians rated less hyperactivity and impulsivity, better speech','Insomnia, somnolence']],
+['Bumetanide','positive','Open and double-blind trials positive.',['Selective NKCC1 antagonist (diuretic); <b>restores inhibitory GABA action</b>','Target: social reciprocity, adaptive behaviour; also TSC behaviour features','Hypokalaemia, dehydration, diuresis-related events']],
+['Cannabinoids','open','Trials ongoing; efficacy not yet shown.',['CBD, cannabidivarin, THC, CBD:THC ratios, medical marijuana','Endocannabinoid system: plasticity, immunity, metabolism','Good for <b>treatment-resistant epilepsy</b> (often syndromal ASD)','Targets: irritability, disruptive and repetitive behaviours, social communication','Sedation, intoxication, <b>liver function abnormalities</b>']],
+['rTMS / deep TMS','open','See Chapter 40.',['Targets repetitive behaviours, irritability, depression, anxiety, social communication','Small risk of <b>seizure</b>. Complementary approaches: Chapter 29']]]]];
+const E=s=>s;let h='',m='';
+C.forEach(([id,t,c,lead,tg,ae,ds])=>{
+ m+=`<a href="#${id}" style="--c:var(${c})"><b>${t.split(' and ')[0].split(',')[0]}</b><span>${ds.length} ${ds.length>1?'drugs':'drug'}</span></a>`;
+ h+=`<section id="${id}" class="reveal"><h2><span class="dot" style="--c:var(${c})"></span>${t}</h2><p class="lead">${lead}</p>
+ <div class="grid"><div class="card" style="--c:var(${c})"><h3>Targets</h3><p>${tg}</p></div><div class="card" style="--c:var(--red)"><h3>Watch for</h3><p>${ae}</p></div></div>
+ <div class="grid" style="margin-top:14px">`+ds.map(([n,v,ev,p])=>`<div class="card drug" data-v="${v}" style="--c:var(${V[v][1]})"><h3>${n}</h3><span class="vt">${V[v][0]}</span><p class="note">${ev}</p><ul>${p.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('')+`</div></section>`;});
+document.getElementById('classes').innerHTML=h;document.getElementById('mapg').innerHTML=m;
+const ord=['approved','positive','mixed','negative','open'];let r='';
+ord.forEach(o=>C.forEach(k=>k[6].forEach(d=>{if(d[1]===o)r+=`<tr><td><span class="vt" style="--c:var(${V[o][1]})">${V[o][0]}</span></td><td><b>${d[0]}</b></td><td>${d[2]}</td></tr>`})));
+document.getElementById('sb').insertAdjacentHTML('beforeend',r);
+document.getElementById('flt').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+ document.querySelectorAll('#flt button').forEach(x=>x.classList.toggle('on',x===b));
+ document.querySelectorAll('.drug').forEach(d=>d.style.display=(b.dataset.f==='all'||d.dataset.v===b.dataset.f)?'':'none')});
+</script>
+<script>
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const root=document.documentElement;
+try{const t=localStorage.getItem('asdtheme3');if(t)root.dataset.theme=t}catch(e){}
+$('#theme').onclick=()=>{const dark=root.dataset.theme?root.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches;
+  root.dataset.theme=dark?'light':'dark';try{localStorage.setItem('asdtheme3',root.dataset.theme)}catch(e){}};
+const bar=$('#bar'),links=$$('#links a');let tick=false;
+addEventListener('scroll',()=>{if(tick)return;tick=true;requestAnimationFrame(()=>{const h=document.documentElement;bar.style.transform='scaleX('+(h.scrollTop/(h.scrollHeight-h.clientHeight||1))+')';tick=false})},{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');$$('.fill',e.target).forEach(f=>f.style.width=f.dataset.w+'%');io.unobserve(e.target)}}),{threshold:.1});
+$$('.reveal').forEach(s=>io.observe(s));
+const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id));
+  const a=$('#links a.on');if(a){const n=$('#links');n.scrollLeft=a.offsetLeft-n.clientWidth/2+a.offsetWidth/2}}}),{rootMargin:'-40% 0px -55% 0px'});
+$$('main section').forEach(s=>so.observe(s));
+$$('[data-n]').forEach(el=>{const n=+el.dataset.n,s=el.dataset.s||'';let i=0;const t=setInterval(()=>{i+=Math.ceil(n/30);if(i>=n){i=n;clearInterval(t)}el.textContent=i+s},30)});
+$$('[data-seg]').forEach(g=>g.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+  $$('button',g).forEach(x=>x.classList.toggle('on',x===b));
+  $$('.pane',g.parentElement).forEach(p=>p.classList.toggle('on',p.id===b.dataset.p))}));
+const Q=[["How many FDA-approved drugs for ASD, and for what?","Two: risperidone (2006) and aripiprazole (2009), for irritability and disruptive behaviour, not core symptoms."],
+["Why treat disruptive behaviours at all?","It lets children take part in and benefit from behavioural and educational interventions."],
+["Fluoxetine: small vs large trial","Hollander n=39 positive; ACTN n=158 negative with high placebo response. Start low, titrate slowly."],
+["Fluvoxamine: adults vs children","Adults respond; children do not and get hyperactivity, agitation, aggression."],
+["Citalopram STAART result and the irritability clue","n=149, no benefit. High baseline irritability: placebo response 5% vs 50% overall."],
+["Escitalopram design and doses","Open-label n=58; SERT haplotype affects response; 2.5 to 20 mg/day."],
+["Risperidone vs aripiprazole side effects","Risperidone: weight gain, EPS, raised prolactin. Aripiprazole: sedation, tremor; no prolactin rise, less weight gain."],
+["Lurasidone outcome","6-wk RCT missed primary; 20 mg beat placebo on global improvement; minimal metabolic effects."],
+["When to consider valproate","Intolerant of or unresponsive to antipsychotics, or comorbid seizures. Trials N=27, 13, 30."],
+["Lamotrigine caution","Start low, titrate slowly to avoid serious rash. Trial negative (high placebo response)."],
+["Methylphenidate in ASD","~50% response; appetite loss, insomnia, outbursts cause high discontinuation."],
+["Guanfacine and clonidine","Reduce hyperactivity, impulsivity, inattention. Clonidine also off-label for sleep; stopping abruptly risks rebound hypertension."],
+["Oxytocin: what worked and what failed","Small studies improved repetitive behaviours, social cognition, quality of life; Spanos 2020 phase 2 failed."],
+["Balovaptan trials","V1a antagonist: VANILLA missed primary (Vineland changes), Aviation and Viaduct failed; well tolerated."],
+["TSO: who, how long, what measure","Adults with high-functioning inflammatory ASD; 28-wk crossover; rigidity and RRBs fell; MERS-R."],
+["Rationale for glutamatergic agents","Glutamate/GABA imbalance: high excitation relative to inhibition."],
+["Memantine outcome","No difference alone; risperidone + memantine reduced disruptive behaviour more than risperidone alone."],
+["NAC uses","Fewer disruptive behaviours; hair pulling, skin picking; adjunct for hyperactivity and irritability."],
+["Bumetanide mechanism and target","NKCC1 antagonist restoring inhibitory GABA; social reciprocity, adaptive behaviour. Watch potassium and hydration."],
+["Cannabinoids in ASD","Trials ongoing; proven in resistant epilepsy. Sedation, intoxication, LFT changes."]];
+$('#cards').innerHTML=Q.map(([q,a])=>`<button class="fc"><div><span>${q}</span><span>${a}</span></div></button>`).join('');
+$('#cards').addEventListener('click',e=>{const c=e.target.closest('.fc');if(c)c.classList.toggle('flip')});
+(()=>{const K=['ACTN','STAART','RUPP','MERS-R','SSRIs','NMDA','GABA','TSO','NAC','CBD','THC','RRBs','SIB','OCD','ADHD','EPS','LFTs'];
+ const re=new RegExp('(?<![A-Za-z])('+K.join('|')+')(?![A-Za-z])','g');
+ const w=document.createTreeWalker($('main'),NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest('b,.kw,button,#revise,h2,h3,th,.map,.tag,.stat,summary')?NodeFilter.FILTER_REJECT:(re.lastIndex=0,re.test(n.nodeValue)?NodeFilter.FILTER_ACCEPT:NodeFilter.FILTER_REJECT)});
+ const L=[];while(w.nextNode())L.push(w.currentNode);
+ L.forEach(n=>{const s=document.createElement('span');s.innerHTML=n.nodeValue.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(re,'<span class="kw">$1</span>');n.replaceWith(...s.childNodes)});})();
+$('#hl').onclick=e=>{const off=document.body.classList.toggle('nohl');e.currentTarget.setAttribute('aria-pressed',!off);e.currentTarget.classList.toggle('active',!off)};$('#hl').classList.add('active');
+$$('#links a,.map a').forEach(a=>a.addEventListener('click',e=>{const t=$(a.getAttribute('href'));if(!t)return;e.preventDefault();scrollTo({top:t.getBoundingClientRect().top+scrollY-64,behavior:'smooth'})}));
+const rc=$('#recall');
+rc.onclick=()=>{const on=document.body.classList.toggle('recall');rc.classList.toggle('active',on);rc.textContent='Recall mode: '+(on?'on':'off');
+  $$('main .card p, main .card li, main .hy p').forEach(el=>el.classList.toggle('rc',on&&!el.closest('#revise')));
+  if(!on)$$('.rc').forEach(x=>x.classList.remove('rc','show'))};
+document.addEventListener('click',e=>{const el=e.target.closest('.rc');if(el)el.classList.add('show')});
+</script>
+</body>
+</html>

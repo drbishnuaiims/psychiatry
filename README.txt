@@ -1,3 +1,8 @@
+I added new chapter files in books/. Run python3 scripts/build_books.py,
+check the new titles and links, and show me the changes before committing.
+
+
+
 ./manage.sh publish "Added new"
 
 # Psychiatry Knowledge Platform
