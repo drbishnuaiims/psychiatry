@@ -123,6 +123,27 @@ window.GENERATED_GUIDELINES = [
     "readTime": "1 min read"
   },
   {
+    "title": "Drug Treatment of Epilepsy – Visual Notes",
+    "shortTitle": "Drug Treatment of Epilepsy – Visual Notes",
+    "authors": "Psychiatry CPG Notes",
+    "year": "",
+    "journal": "Books / Nelson Textbook Of Pediatrics",
+    "category": "Books / Nelson Textbook Of Pediatrics",
+    "description": "Visual revision notes from Nelson Textbook of Pediatrics, Chapter 633.6, pp. 3604–3616.",
+    "tags": [
+      "Nelson Textbook Of Pediatrics",
+      "Books"
+    ],
+    "keywords": [
+      "Drug Treatment of Epilepsy – Visual Notes",
+      "Drug treatment of seizures and epilepsy",
+      "Nelson Textbook Of Pediatrics",
+      "Epilepsy Pharmacotherapy Visual Notes"
+    ],
+    "url": "books/nelson-textbook-of-pediatrics/neurology-chapter/Epilepsy_Pharmacotherapy_Visual_Notes.html",
+    "readTime": "20 min read"
+  },
+  {
     "title": "Headache classification (ICHD-3): square clinical cards",
     "shortTitle": "Headache classification (ICHD-3): square clinical cards",
     "authors": "Psychiatry CPG Notes",

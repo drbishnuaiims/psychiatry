@@ -10,6 +10,7 @@ ROOT = Path(__file__).resolve().parent.parent
 NAMES = {
     "abc-of-epilepsy-bmjbooks": "ABC of Epilepsy",
     "epilepsy-prescriber-guide-to-aed": "Epilepsy Prescriber's Guide to AEDs",
+    "nelson-textbook-of-pediatrics": "Nelson Textbook of Pediatrics",
     "oxford-textbook-epilepsy": "Oxford Textbook of Epilepsy",
     "oxford-textbook-headache": "Oxford Textbook of Headache",
     "perioperative-psychiatry": "Perioperative Psychiatry",

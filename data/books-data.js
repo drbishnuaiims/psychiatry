@@ -36,6 +36,16 @@ window.BOOKS = [
   ]
  },
  {
+  "id": "nelson-textbook-of-pediatrics",
+  "title": "Nelson Textbook of Pediatrics",
+  "chapters": [
+   {
+    "title": "Drug Treatment of Epilepsy – Visual Notes",
+    "file": "books/nelson-textbook-of-pediatrics/neurology-chapter/Epilepsy_Pharmacotherapy_Visual_Notes.html"
+   }
+  ]
+ },
+ {
   "id": "oxford-textbook-headache",
   "title": "Oxford Textbook of Headache",
   "chapters": [

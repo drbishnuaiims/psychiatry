@@ -28,6 +28,24 @@
 const GUIDELINES = [
 
   {
+    title: "Drug Treatment of Seizures and Epilepsy",
+    shortTitle: "Epilepsy Pharmacotherapy",
+    authors: "Nelson Textbook of Pediatrics",
+    year: "2026",
+    journal: "Nelson Textbook of Pediatrics / Neurology",
+    category: "Books / Nelson Textbook of Pediatrics / Neurology",
+    description: "Visual revision notes on pediatric seizure treatment and epilepsy pharmacotherapy, covering treatment timing, drug selection, monitoring, stopping therapy, status epilepticus and practical counselling.",
+    tags: ["Epilepsy", "Seizures", "Pediatric Neurology", "Visual Notes"],
+    keywords: [
+      "epilepsy", "pediatric epilepsy", "seizure treatment", "antiepileptic drugs",
+      "antiseizure medications", "pharmacotherapy", "drug-resistant epilepsy",
+      "status epilepticus", "Nelson Textbook of Pediatrics", "neuropharmacology"
+    ],
+    url: "books/nelson-textbook-of-pediatrics/neurology-chapter/Epilepsy_Pharmacotherapy_Visual_Notes.html",
+    readTime: "20 min read"
+  },
+
+  {
     title: "Vortioxetine: Square Clinical Cards",
     shortTitle: "Vortioxetine Clinical Cards",
     authors: "The Prescriber's Guide: Psychiatry",
