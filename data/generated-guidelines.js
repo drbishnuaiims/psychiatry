@@ -911,6 +911,27 @@ window.GENERATED_GUIDELINES = [
     "readTime": "1 min read"
   },
   {
+    "title": "Obsessive–Compulsive Disorder – Visual Notes",
+    "shortTitle": "Obsessive–Compulsive Disorder",
+    "authors": "Stein et al., Nature Reviews Disease Primers",
+    "year": "2019",
+    "journal": "Disorders / OCRD",
+    "category": "Disorders / OCRD",
+    "description": "Visual revision notes on obsessive-compulsive disorder: epidemiology, genetics, neurocircuitry, DSM-5 diagnosis, assessment scales, CBT/ERP, SSRIs, treatment resistance, neuromodulation and surgery.",
+    "tags": [
+      "OCRD",
+      "Disorders"
+    ],
+    "keywords": [
+      "Obsessive–Compulsive Disorder – Visual Notes",
+      "Obsessive–compulsive disorder",
+      "OCRD",
+      "Ocd Primer Notes"
+    ],
+    "url": "disorders/ocrd/ocd_primer_notes.html",
+    "readTime": "20 min read"
+  },
+  {
     "title": "Chronic Insomnia — OPD Clinical Guide",
     "shortTitle": "Chronic Insomnia",
     "authors": "Psychiatry CPG Notes",

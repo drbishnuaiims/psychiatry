@@ -28,6 +28,25 @@
 const GUIDELINES = [
 
   {
+    title: "Obsessive-Compulsive Disorder: Visual Revision Notes",
+    shortTitle: "OCD Visual Revision Notes",
+    authors: "Stein et al.",
+    year: "2019",
+    journal: "Nature Reviews Disease Primers",
+    category: "Obsessive-Compulsive and Related Disorders / OCD",
+    description: "Visual revision notes on obsessive-compulsive disorder, covering epidemiology, genetics, neurocircuitry, DSM-5 diagnosis, assessment scales, CBT/ERP, SSRIs, treatment resistance, neuromodulation and surgery.",
+    tags: ["Obsessive-Compulsive Disorder", "OCD", "Visual Notes", "ERP"],
+    keywords: [
+      "obsessive compulsive disorder", "OCD", "Nature Reviews Disease Primers",
+      "Stein OCD primer", "Y-BOCS", "DSM-5 OCD", "ERP", "CBT", "SSRIs",
+      "treatment resistant OCD", "deep brain stimulation", "DBS", "rTMS",
+      "obsessive-compulsive and related disorders", "OCRD"
+    ],
+    url: "disorders/ocrd/ocd_primer_notes.html",
+    readTime: "20 min read"
+  },
+
+  {
     title: "Drug Treatment of Seizures and Epilepsy",
     shortTitle: "Epilepsy Pharmacotherapy",
     authors: "Nelson Textbook of Pediatrics",

@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Obsessive–Compulsive Disorder – Visual Notes</title>
+<meta name="claude:search" content="Visual revision notes on obsessive-compulsive disorder from the Nature Reviews Disease Primers article: epidemiology, genetics, neurocircuitry, DSM-5 diagnosis, assessment scales, CBT/ERP, SSRIs, treatment resistance, neuromodulation and surgery. Apple-style page with flashcards and treatment flow.">
+<meta name="description" content="Visual revision notes on obsessive-compulsive disorder: epidemiology, genetics, neurocircuitry, DSM-5 diagnosis, assessment scales, CBT/ERP, SSRIs, treatment resistance, neuromodulation and surgery.">
+<meta name="keywords" content="obsessive-compulsive disorder, OCD, Y-BOCS, DSM-5, CBT, ERP, SSRIs, treatment resistant OCD, DBS, rTMS">
+<meta name="author" content="Stein et al., Nature Reviews Disease Primers">
+<style>
+:root{
+  --bg:#f5f5f7;--card:#fff;--text:#1d1d1f;--sub:#6e6e73;--line:#d2d2d7;
+  --blue:#0071e3;--green:#34c759;--orange:#ff9500;--red:#ff3b30;--purple:#af52de;--teal:#30b0c7;--pink:#ff2d55;--yellow:#ffcc00;--grey:#8e8e93;
+  --glass:rgba(245,245,247,.86);--shadow:0 4px 24px rgba(0,0,0,.06);
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#000;--card:#1c1c1e;--text:#f5f5f7;--sub:#98989d;--line:#38383a;--blue:#2997ff;--glass:rgba(0,0,0,.86);--shadow:none}}
+:root[data-theme="dark"]{--bg:#000;--card:#1c1c1e;--text:#f5f5f7;--sub:#98989d;--line:#38383a;--blue:#2997ff;--glass:rgba(0,0,0,.86);--shadow:none}
+*{box-sizing:border-box}
+html{scroll-padding-top:calc(72px + env(safe-area-inset-top,0px));-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",Helvetica,Arial,sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:var(--glass);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);transform:translateZ(0);border-bottom:1px solid var(--line)}
+.nav-in{max-width:1000px;margin:auto;display:flex;align-items:center;gap:6px;padding:10px 16px;overflow-x:auto;scrollbar-width:none}
+.nav-in::-webkit-scrollbar{display:none}
+.nav-in b{font-weight:600;font-size:14px;margin-right:10px;white-space:nowrap;background:none!important}
+.nav-in a{color:var(--sub);text-decoration:none;font-size:13px;padding:6px 12px;border-radius:980px;white-space:nowrap;transition:background .25s,color .25s}
+.nav-in a.on{background:var(--text);color:var(--bg)}
+#bar{position:absolute;left:0;bottom:-1px;height:2px;width:100%;background:var(--blue);transform:scaleX(0);transform-origin:0 50%;will-change:transform}
+button{font:inherit;cursor:pointer}
+.pill{border:0;background:var(--card);color:var(--text);padding:6px 14px;border-radius:980px;font-size:13px;box-shadow:var(--shadow);white-space:nowrap}
+.pill:first-of-type{margin-left:auto}
+.pill.active{background:var(--blue);color:#fff}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px;border-radius:8px}
+header{text-align:center;padding:72px 20px 48px;max-width:860px;margin:auto}
+h1{font-size:clamp(34px,7vw,62px);line-height:1.05;letter-spacing:-.03em;font-weight:700;margin:0 0 14px;background:linear-gradient(90deg,var(--teal),var(--blue),var(--purple));-webkit-background-clip:text;background-clip:text;color:transparent}
+header p{font-size:clamp(17px,2.4vw,22px);color:var(--sub);margin:0 auto;max-width:660px}
+.hero-stats{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:32px}
+.stat{background:var(--card);border-radius:20px;padding:14px 20px;box-shadow:var(--shadow);min-width:130px}
+.stat b{display:block;font-size:26px;letter-spacing:-.02em;background:none!important}.stat span{font-size:13px;color:var(--sub)}
+main{max-width:1000px;margin:auto;padding:0 16px 80px}
+section{margin:56px 0}
+h2{font-size:clamp(28px,4.5vw,40px);letter-spacing:-.025em;margin:0 0 6px;line-height:1.1}
+.lead{color:var(--sub);font-size:18px;margin:0 0 22px;max-width:700px}
+h3{font-size:20px;margin:0 0 8px;letter-spacing:-.01em}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(270px,1fr))}
+.card{background:var(--card);border-radius:22px;padding:22px;box-shadow:var(--shadow);transition:transform .3s,box-shadow .3s}
+@media (hover:hover){.card:hover{transform:translateY(-3px);box-shadow:0 10px 30px rgba(0,0,0,.12)}}
+.card p,.card li{font-size:15.5px;margin:4px 0}.card ul{padding-left:18px;margin:6px 0}
+.note{color:var(--sub);font-size:14px!important}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:8px;background:var(--c,var(--blue))}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:3px 10px;border-radius:980px;background:color-mix(in srgb,var(--c,var(--blue)) 15%,transparent);color:var(--c,var(--blue));margin:2px 4px 2px 0}
+.hy{background:linear-gradient(135deg,#0a84ff22,#af52de22);border:1px solid color-mix(in srgb,var(--purple) 35%,transparent);border-radius:22px;padding:18px 22px;margin-top:14px}
+.hy p{margin:4px 0;font-size:15.5px}.hy b:first-child{color:var(--purple)}
+.warn{background:linear-gradient(135deg,#ff3b3022,#ff950022);border-color:color-mix(in srgb,var(--red) 40%,transparent)}
+.warn b:first-child{color:var(--red)}
+b{font-weight:600}
+.card b,.hy b,details b{--hl:var(--c,#ffd60a);background:linear-gradient(color-mix(in srgb,var(--hl) 28%,transparent),color-mix(in srgb,var(--hl) 28%,transparent)) no-repeat 0 0/0% 100%;transition:background-size .9s .35s ease;-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:0 2px}
+.in b{background-size:100% 100%}
+.hy b:first-child{background:none}
+.kw{font-weight:600;color:var(--blue);background:color-mix(in srgb,var(--blue) 12%,transparent);padding:1px 7px;border-radius:7px}
+.nohl b,.nohl .kw{background:none!important;color:inherit;padding:0}
+.reveal{opacity:0;transform:translate3d(0,16px,0);transition:opacity .6s ease-out,transform .6s ease-out}
+.reveal.in{opacity:1;transform:none}
+details{background:var(--card);border-radius:18px;padding:0 20px;margin:10px 0;box-shadow:var(--shadow)}
+summary{list-style:none;cursor:pointer;padding:16px 0;font-weight:600;display:flex;justify-content:space-between;align-items:center;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:24px;font-weight:300;color:var(--blue);transition:transform .3s}
+details[open] summary::after{transform:rotate(45deg)}
+details .body{padding:0 0 16px;font-size:15.5px;animation:drop .35s ease}
+details .body li{margin:4px 0}
+@keyframes drop{from{opacity:0;transform:translateY(-6px)}}
+.seg{display:inline-flex;background:color-mix(in srgb,var(--sub) 18%,transparent);border-radius:12px;padding:3px;margin-bottom:16px;flex-wrap:wrap}
+.seg button{border:0;background:none;color:var(--text);padding:7px 16px;border-radius:9px;font-size:14px;transition:.25s}
+.seg button.on{background:var(--card);box-shadow:0 2px 8px rgba(0,0,0,.15);font-weight:600}
+.pane{display:none}.pane.on{display:block;animation:drop .4s ease}
+.bars .row{display:grid;grid-template-columns:165px 1fr 60px;align-items:center;gap:10px;margin:9px 0;font-size:14px}
+.track{height:12px;border-radius:9px;background:color-mix(in srgb,var(--sub) 20%,transparent);overflow:hidden}
+.fill{height:100%;width:0;border-radius:9px;background:var(--c,var(--blue));transition:width 1.3s cubic-bezier(.2,.7,.2,1)}
+.tablew{overflow-x:auto;border-radius:18px;background:var(--card);box-shadow:var(--shadow)}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:14.5px}
+th,td{text-align:left;padding:12px 16px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;color:var(--sub);font-weight:600}tr:last-child td{border:0}
+.map{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.map a{display:block;text-decoration:none;color:var(--text);background:var(--card);border-radius:18px;padding:16px;box-shadow:var(--shadow);border-top:4px solid var(--c);font-size:14px}
+.map a b{display:block;font-size:16px;margin-bottom:2px}.map a span{color:var(--sub)}
+.tri{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));counter-reset:s}
+.tri .card{border-top:4px solid var(--c)}
+.tri .card::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--c);color:#fff;font-weight:700;margin-bottom:10px}
+.flow{display:grid;gap:30px;max-width:640px;margin:auto;counter-reset:f}
+.flow .card{position:relative;border-left:5px solid var(--c)}
+.flow .card:not(:last-child)::after{content:"↓";position:absolute;left:50%;bottom:-30px;transform:translateX(-50%);font-size:22px;color:var(--sub)}
+.arrow{display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;margin:14px 0}
+.arrow .card{flex:1;min-width:230px;text-align:center}
+.arrow i{font-style:normal;font-size:28px;color:var(--sub)}
+.fc-wrap{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.fc{perspective:900px;height:180px;border:0;background:none;padding:0;text-align:left}
+.fc div{position:relative;width:100%;height:100%;transition:transform .6s cubic-bezier(.2,.7,.2,1);transform-style:preserve-3d}
+.fc.flip div{transform:rotateY(180deg)}
+.fc span{position:absolute;inset:0;-webkit-backface-visibility:hidden;backface-visibility:hidden;border-radius:22px;padding:20px;display:flex;align-items:center;font-size:16px;background:var(--card);color:var(--text);box-shadow:var(--shadow)}
+.fc span:last-child{transform:rotateY(180deg);background:var(--blue);color:#fff;font-size:15px}
+.recall .rc{filter:blur(7px);cursor:pointer;transition:filter .3s;user-select:none}
+.recall .rc.show{filter:none}
+footer{text-align:center;color:var(--sub);font-size:13px;padding:30px 20px 60px}
+@media (max-width:560px){.bars .row{grid-template-columns:110px 1fr 48px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<nav>
+  <div class="nav-in" id="links">
+    <b>OCD</b>
+    <a href="#over">Overview</a><a href="#ocrd">OCRDs</a><a href="#symp">Symptoms</a><a href="#epi">Epidemiology</a><a href="#risk">Risk factors</a><a href="#mech">Mechanisms</a><a href="#dx">Diagnosis</a><a href="#assess">Assessment</a><a href="#tx">Treatment</a><a href="#resist">Resistance</a><a href="#surg">Neuromodulation</a><a href="#qol">Quality of life</a><a href="#out">Outlook</a><a href="#revise">Revise</a>
+    <button class="pill" id="hl" aria-pressed="true">Highlights</button><button class="pill" id="theme" aria-label="Toggle light or dark mode">Theme</button>
+  </div>
+  <div id="bar"></div>
+</nav>
+
+<header>
+  <h1>Obsessive–compulsive disorder</h1>
+  <p>Visual revision notes for DM Child Psychiatry and MD Psychiatry. Source: Stein et al., Nature Reviews Disease Primers 2019.</p>
+  <div class="hero-stats">
+    <div class="stat"><b data-n="3" data-s="%">0</b><span>lifetime prevalence (2–3%)</span></div>
+    <div class="stat"><b data-n="90" data-s="%">0</b><span>have another lifetime disorder</span></div>
+    <div class="stat"><b data-n="40" data-s="%">0</b><span>additive genetic variance</span></div>
+    <div class="stat"><b data-n="50" data-s="%">0</b><span>fail to fully respond to first line</span></div>
+  </div>
+</header>
+
+<main>
+<section id="map" class="reveal">
+  <h2>The big picture</h2>
+  <p class="lead">Thirteen blocks to hold in your head. Tap one to jump to it.</p>
+  <div class="map">
+    <a href="#over" style="--c:var(--blue)"><b>Overview</b><span>Obsessions, compulsions</span></a>
+    <a href="#ocrd" style="--c:var(--purple)"><b>OCRDs</b><span>DSM-5 and ICD-11 group</span></a>
+    <a href="#symp" style="--c:var(--teal)"><b>Symptoms</b><span>Five dimensions</span></a>
+    <a href="#epi" style="--c:var(--green)"><b>Epidemiology</b><span>Onset, comorbidity</span></a>
+    <a href="#risk" style="--c:var(--orange)"><b>Risk factors</b><span>Genes and environment</span></a>
+    <a href="#mech" style="--c:var(--red)"><b>Mechanisms</b><span>CSTC circuits</span></a>
+    <a href="#dx" style="--c:var(--blue)"><b>Diagnosis</b><span>DSM-5 criteria</span></a>
+    <a href="#assess" style="--c:var(--teal)"><b>Assessment</b><span>Y-BOCS and others</span></a>
+    <a href="#tx" style="--c:var(--green)"><b>Treatment</b><span>ERP, SSRIs</span></a>
+    <a href="#resist" style="--c:var(--orange)"><b>Resistance</b><span>Augmentation</span></a>
+    <a href="#surg" style="--c:var(--red)"><b>Neuromodulation</b><span>rTMS, DBS, surgery</span></a>
+    <a href="#qol" style="--c:var(--pink)"><b>Quality of life</b><span>Burden, domains</span></a>
+    <a href="#out" style="--c:var(--purple)"><b>Outlook</b><span>Open questions</span></a>
+  </div>
+</section>
+
+<section id="over" class="reveal">
+  <h2>What is OCD?</h2>
+  <p class="lead">A highly prevalent, chronic and disabling condition. The key example of the obsessive–compulsive and related disorders, which are often underdiagnosed and undertreated.</p>
+  <div class="grid">
+    <div class="card" style="--c:var(--purple)"><h3><span class="dot"></span>Obsessions</h3><p>Repetitive, persistent <b>thoughts, images, impulses or urges</b> that are intrusive and unwanted, and commonly linked to anxiety.</p></div>
+    <div class="card" style="--c:var(--teal)"><h3><span class="dot"></span>Compulsions</h3><p>Repetitive <b>behaviours or mental acts</b> the person feels driven to perform in response to an obsession, by rigid rules, or to reach a sense of “completeness”.</p></div>
+  </div>
+  <div class="grid" style="margin-top:14px">
+    <div class="card" style="--c:var(--blue)"><h3>Key points</h3><ul><li>Children may struggle to identify or describe obsessions. Most adults recognise both.</li><li>Most patients know the symptoms are excessive and wish for more control.</li><li><b>Avoidance</b> is a key feature: activities are curtailed to prevent triggering obsessions.</li></ul></div>
+    <div class="card" style="--c:var(--orange)"><h3>Model debate</h3><p>The classic cognitive–behavioural model: obsession raises anxiety, compulsion follows. Some evidence suggests <b>compulsive behaviour comes first</b> and obsessions are a post-hoc rationalisation. This needs further study.</p></div>
+  </div>
+  <div class="hy"><b>Less common symptoms:</b><p>Scrupulosity, obsessional jealousy and musical obsessions. Hoarding to prevent harm can occur in OCD, whereas failure to discard items as such is hoarding disorder.</p></div>
+</section>
+
+<section id="ocrd" class="reveal">
+  <h2>Obsessive–compulsive and related disorders</h2>
+  <p class="lead">Overlapping comorbidity and family history, but key differences in biology, assessment and management.</p>
+  <div class="grid">
+    <div class="card" style="--c:var(--blue)"><h3>DSM-5 and ICD-11</h3><ul><li>OCD (previously an anxiety disorder)</li><li>Body dysmorphic disorder (previously somatoform)</li><li>Trichotillomania (previously impulse control)</li><li><b>Hoarding disorder</b> and <b>excoriation disorder</b> (new)</li></ul></div>
+    <div class="card" style="--c:var(--teal)"><h3>ICD-11 adds</h3><ul><li><b>Tourette syndrome</b> (also neurodevelopmental)</li><li><b>Hypochondriasis</b> (also anxiety)</li><li><b>Olfactory reference syndrome</b> (new)</li></ul></div>
+    <div class="card" style="--c:var(--purple)"><h3>Sensory phenomena</h3><p><b>Premonitory urges</b> and <b>“just right” perceptions</b> (continuing compulsions until things feel just right) occur in OCD and Tourette syndrome.</p></div>
+  </div>
+</section>
+
+<section id="symp" class="reveal">
+  <h2>Symptom dimensions</h2>
+  <p class="lead">Four-factor or five-factor models are supported worldwide. Within one person, symptoms tend to be stable and change within dimensions.</p>
+  <div class="tablew"><table>
+    <tr><th>Dimension</th><th>Obsessions</th><th>Compulsions</th></tr>
+    <tr><td><b>Contamination</b></td><td>Dirt, germs</td><td>Washing, showering, cleaning</td></tr>
+    <tr><td><b>Harm-related</b></td><td>Harm to self or others</td><td>Checking</td></tr>
+    <tr><td><b>Unacceptable thoughts</b></td><td>Aggressive, sexual, religious</td><td>Mental rituals, praying</td></tr>
+    <tr><td><b>Symmetry</b></td><td>Symmetry concerns</td><td>Ordering, straightening, repeating, counting</td></tr>
+    <tr><td><b>Hoarding</b></td><td>Hoarding or saving concerns</td><td>Hoarding behaviours</td></tr>
+  </table></div>
+  <p class="note" style="margin-top:10px">Culture shapes content (for example, contamination fears about syphilis in one region and HIV in another), but dimensions are uniform across the world.</p>
+</section>
+
+<section id="epi" class="reveal">
+  <h2>Epidemiology</h2>
+  <div class="grid">
+    <div class="card" style="--c:var(--green)"><h3>Prevalence and onset</h3><ul><li>Lifetime prevalence <b>2–3%</b>, varying by region</li><li>All income levels and socioeconomic classes</li><li>Community: <b>more common in females</b>. Clinical samples: ratio fairly even</li><li>Males: nearly a quarter have onset <b>before age 10</b></li><li>Females: onset often in adolescence; can be triggered <b>peripartum or postpartum</b></li><li>Odds of onset highest at <b>18–29 years</b>; few onsets after 30</li><li>Persistent for decades, though remission occurs in many</li></ul></div>
+    <div class="card" style="--c:var(--red)"><h3>Morbidity (NCS-R)</h3><ul><li><b>65.3%</b> of 12-month cases had severe role impairment (Sheehan Disability Scale)</li><li><b>45.7 days</b> out of role per year</li><li>Increased mortality; possibly more general medical disorders</li><li>Only <b>30.9%</b> of severe cases received OCD-specific treatment</li></ul></div>
+  </div>
+  <div class="card bars" style="--c:var(--teal);margin-top:14px">
+    <h3>Comorbid lifetime disorders in OCD (NCS-R, approximate values read from Fig. 3)</h3>
+    <p class="note">90% of respondents met criteria for another lifetime disorder.</p>
+    <div class="row"><span>Any anxiety disorder</span><div class="track"><div class="fill" data-w="76" style="--c:var(--teal)"></div></div><b>~76%</b></div>
+    <div class="row"><span>Any mood disorder</span><div class="track"><div class="fill" data-w="63" style="--c:var(--yellow)"></div></div><b>~63%</b></div>
+    <div class="row"><span>Any impulse-control</span><div class="track"><div class="fill" data-w="56" style="--c:var(--blue)"></div></div><b>~56%</b></div>
+    <div class="row"><span>Any substance use</span><div class="track"><div class="fill" data-w="39" style="--c:var(--orange)"></div></div><b>~39%</b></div>
+    <div class="row"><span>Social phobia</span><div class="track"><div class="fill" data-w="43" style="--c:var(--teal)"></div></div><b>~43%</b></div>
+    <div class="row"><span>Specific phobia</span><div class="track"><div class="fill" data-w="43" style="--c:var(--teal)"></div></div><b>~43%</b></div>
+    <div class="row"><span>Bipolar (broad)</span><div class="track"><div class="fill" data-w="23" style="--c:var(--yellow)"></div></div><b>~23%</b></div>
+    <div class="row"><span>Major depression</span><div class="track"><div class="fill" data-w="4" style="--c:var(--yellow)"></div></div><b>~4%</b></div>
+  </div>
+  <div class="hy"><b>Temporal order:</b><p>OCD began <b>after</b> anxiety disorders in 79.2%, <b>after</b> impulse-control disorders in 92.8%, after substance use disorders in 58.9%, and about equally before or after mood disorders. Tic disorders and other OCRDs also commonly co-occur.</p></div>
+  <details><summary>Limitations of the epidemiological evidence</summary><div class="body"><ul><li>Many surveys use lay interviewers, and validity against clinician diagnosis is questioned.</li><li>Cross-national data with similar methods are sparse.</li><li>The CIDI does not rigorously separate OCD from other OCRDs (body dysmorphic disorder, hoarding, Tourette syndrome).</li></ul></div></details>
+</section>
+
+<section id="risk" class="reveal">
+  <h2>Risk factors</h2>
+  <div class="grid">
+    <div class="card" style="--c:var(--purple)"><h3>Twin studies</h3><ul><li>Additive genetic effects: <b>~40%</b> of variance</li><li>Non-shared environment: <b>~51%</b></li><li>Early-onset OCD with tics may be more heritable</li><li>Gene–environment interaction and general factors (negative emotionality) have preliminary support</li></ul></div>
+    <div class="card" style="--c:var(--blue)"><h3>Molecular genetics</h3><ul><li>Candidate genes (serotonergic, catecholaminergic, glutamatergic): underpowered</li><li>GWAS: <b>polygenic</b>, many small-effect loci, including glutamatergic genes</li><li>CNVs: <b>3.3-fold</b> more large deletions; half at <b>16p13.11</b>; de novo large CNV rate 1.4%, midway between controls and autism</li></ul></div>
+    <div class="card" style="--c:var(--orange)"><h3>Environmental</h3><p>Adverse <b>perinatal events</b> (birth complications) and <b>stressful or traumatic events</b>. The relationship with the “environome” needs more work.</p></div>
+  </div>
+</section>
+
+<section id="mech" class="reveal">
+  <h2>Mechanisms and pathophysiology</h2>
+  <div class="seg" data-seg>
+    <button class="on" data-p="m1">Cognitive</button><button data-p="m2">Circuits</button><button data-p="m3">Imaging</button><button data-p="m4">Molecular</button><button data-p="m5">Neurology</button>
+  </div>
+  <div class="pane on" id="m1"><div class="grid">
+    <div class="card" style="--c:var(--blue)"><h3>Behavioural models</h3><ul><li>Obsessions as noxious stimuli the person <b>fails to habituate</b> to</li><li>Negative interpretations drive neutralising behaviours (compulsions), which maintain obsessions</li><li>Deficits in <b>extinction learning</b></li></ul><p class="note">Basis for habituation (ERP), belief disconfirmation (cognitive therapy) and exposure optimisation.</p></div>
+    <div class="card" style="--c:var(--purple)"><h3>Key meta-cognitions</h3><ul><li><b>Overestimation of threat</b></li><li>Excessive concern about <b>controlling one’s thoughts</b></li></ul></div>
+    <div class="card" style="--c:var(--orange)"><h3>Neuropsychology</h3><ul><li>Executive: cognitive flexibility, planning, working memory, response inhibition</li><li>Disgust processing, fear extinction, reward processing, emotion regulation</li><li>Excessive performance monitoring, stimulus–response <b>habit formation</b></li></ul><p class="note">Not yet sensitive or specific enough to guide clinical practice.</p></div></div></div>
+  <div class="pane" id="m2"><p class="lead" style="margin-bottom:12px">Parallel, partly segregated cortico–striato–thalamo–cortical (CSTC) circuits.</p><div class="grid">
+    <div class="card" style="--c:var(--green)"><h3><span class="dot"></span>Sensorimotor CSTC</h3><p>Stimulus–response <b>habitual behaviour</b> (SMA, posterior putamen).</p></div>
+    <div class="card" style="--c:var(--blue)"><h3><span class="dot"></span>Dorsal cognitive CSTC</h3><p>Working memory, planning and emotion regulation (dlPFC, dmPFC, dorsal caudate).</p></div>
+    <div class="card" style="--c:var(--orange)"><h3><span class="dot"></span>Ventral cognitive CSTC</h3><p><b>Response inhibition</b> (IFG, vlPFC, ventral caudate).</p></div>
+    <div class="card" style="--c:var(--yellow)"><h3><span class="dot"></span>Ventral motivational CSTC</h3><p>Stimulus–outcome motivational behaviour (OFC, nucleus accumbens).</p></div>
+    <div class="card" style="--c:var(--red)"><h3><span class="dot"></span>Frontolimbic</h3><p><b>Fear extinction</b> (vmPFC, amygdala).</p></div>
+    <div class="card" style="--c:var(--grey)"><h3><span class="dot"></span>Frontoparietal network</h3><p>Coordination of <b>cognitive control</b>.</p></div></div>
+    <h3 style="margin-top:22px">Disease stage model (Fig. 5)</h3>
+    <div class="arrow"><div class="card" style="--c:var(--blue)"><b>Early (“cause”)</b><p>Dorsal and ventral cognitive, ventral reward and frontolimbic circuits: anxiety, uncertainty, goal-directed behaviour.</p></div><i>→</i><div class="card" style="--c:var(--green)"><b>Late (“consequence”)</b><p>Sensorimotor, dorsal and ventral cognitive circuits: compulsivity with habitual behaviour.</p></div></div></div>
+  <div class="pane" id="m3"><div class="grid">
+    <div class="card" style="--c:var(--red)"><h3>Functional imaging</h3><ul><li>Symptom provocation: more ventral frontostriatal and temporal activation</li><li>Emotional processing: more amygdala (most in unmedicated), right putamen (most in medicated), OFC, ACC, vmPFC</li><li><b>Habit formation</b> increased with caudate hyperactivation</li><li>Affective tasks: over-activation of salience, arousal and habit regions; <b>under-activation of cognitive control</b> regions</li><li>Some changes also seen in unaffected siblings</li></ul></div>
+    <div class="card" style="--c:var(--blue)"><h3>Structural imaging</h3><ul><li>Smaller dorsomedial PFC and insular opercular volumes</li><li><b>Larger putamen and basal ganglia</b>, most in older patients (OCD-specific; chronicity or medication)</li><li>ENIGMA: <b>smaller hippocampus</b> (more with comorbid depression), larger putamen; pallidum larger in child-onset</li><li>Children: larger thalamus when unmedicated</li><li>White matter abnormalities, notably anterior midline tracts</li></ul></div>
+    <div class="card" style="--c:var(--orange)"><h3>Symptom dimension links</h3><ul><li>Aggressive obsessions and checking: smaller right amygdala</li><li>Harm-related: smaller anterior temporal poles</li><li>Contamination: smaller caudate</li></ul><p class="note">Most imaging studies are correlational and compare only with healthy controls.</p></div></div></div>
+  <div class="pane" id="m4"><div class="grid">
+    <div class="card" style="--c:var(--purple)"><h3>Serotonin</h3><p>OCD responds <b>selectively to SRIs</b>, but there is little evidence of a primary serotonin deficit.</p></div>
+    <div class="card" style="--c:var(--blue)"><h3>Dopamine</h3><p>Role in stereotypy and reward. <b>D2 antagonist augmentation</b> works; decreased striatal D2 binding; COMT variants. Central in Tourette syndrome.</p></div>
+    <div class="card" style="--c:var(--green)"><h3>Glutamate</h3><p>Cortico-striatal projections. Genes: <b>SLC1A1, GRIN2B, GRID2, DLGAP1</b>. <b>SAPAP3 (DLGAP3)</b> knockout mice show compulsive grooming that an SSRI reduces. No glutamatergic agent is registered yet.</p></div>
+    <div class="card" style="--c:var(--orange)"><h3>Other</h3><p>Immune, inflammatory and gut-microbiome findings are preliminary.</p></div></div></div>
+  <div class="pane" id="m5"><div class="grid">
+    <div class="card" style="--c:var(--red)"><h3>Neurological insults</h3><ul><li>Encephalitis lethargica and basal ganglia lesions</li><li>Sydenham chorea, neuroacanthocytosis</li><li>Frontal lobe lesions: frontostriatal role</li></ul></div>
+    <div class="card" style="--c:var(--purple)"><h3>PANDAS and PANS</h3><p>Sudden OC symptoms after <b>streptococcal infection</b> (PANDAS), seen in Sydenham chorea and rheumatic fever. Research has broadened to <b>paediatric acute-onset neuropsychiatric syndrome (PANS)</b>: sudden onset after a range of infections or insults.</p></div></div></div>
+</section>
+
+<section id="dx" class="reveal">
+  <h2>Diagnosis</h2>
+  <p class="lead">DSM-5 and ICD-11 both centre on obsessions and/or compulsions, plus a clinical significance and a hierarchy criterion.</p>
+  <div class="tri">
+    <div class="card" style="--c:var(--purple)"><h3>Obsessions</h3><ul><li>Recurrent, persistent, intrusive, unwanted thoughts, urges or images causing marked anxiety</li><li>Person tries to ignore, suppress or neutralise them</li></ul></div>
+    <div class="card" style="--c:var(--teal)"><h3>Compulsions</h3><ul><li>Repetitive behaviours (washing, ordering, checking) or mental acts (praying, counting)</li><li>Aimed at reducing anxiety or preventing a dreaded event, but <b>not realistically connected</b> or clearly excessive</li></ul></div>
+    <div class="card" style="--c:var(--blue)"><h3>Significance</h3><ul><li><b>Time-consuming (over 1 hour a day)</b> or clinically significant distress or impairment</li><li>Not due to a substance or medical condition</li><li>Not better explained by another disorder</li></ul></div>
+  </div>
+  <div class="grid" style="margin-top:14px">
+    <div class="card" style="--c:var(--orange)"><h3>Insight specifiers</h3><p><b>Good or fair:</b> beliefs probably not true.</p><p><b>Poor:</b> beliefs probably true.</p><p><b>Absent or delusional:</b> completely convinced. Do not misdiagnose as psychosis.</p></div>
+    <div class="card" style="--c:var(--red)"><h3>Tic-related specifier</h3><p>Current or past tic disorder. Differs in phenomenology and psychobiology. <b>Males</b> more likely to have early onset (before puberty) and comorbid tics.</p></div>
+  </div>
+  <h3 style="margin-top:26px">Differential diagnosis</h3>
+  <div class="tablew"><table>
+    <tr><th>Condition</th><th>How it differs from OCD</th></tr>
+    <tr><td>Normal intrusive thoughts and habits</td><td>Common in everyone. OCD needs time burden (over 1 hour a day) and distress or impairment.</td></tr>
+    <tr><td>Other OCRDs, illness anxiety, eating disorders</td><td>Different foci of apprehension and form of repetitive behaviour.</td></tr>
+    <tr><td>GAD and depression</td><td>Worries about real-life concerns, less irrational and less ego-dystonic. No compulsions.</td></tr>
+    <tr><td>Addictions, paraphilias, impulse-control disorders</td><td>Ego-syntonic, gratifying component, especially short term.</td></tr>
+    <tr><td>Psychosis</td><td>OCD with poor or absent insight lacks thought disorder and hallucinations.</td></tr>
+    <tr><td>Autism spectrum disorder</td><td>OCD lacks social communication and reciprocity difficulty.</td></tr>
+  </table></div>
+</section>
+
+<section id="assess" class="reveal">
+  <h2>Assessment and prevention</h2>
+  <p class="lead">Goals: accurate diagnosis, symptom profile, severity and treatment targets. Core is a detailed history and mental status exam.</p>
+  <div class="grid">
+    <div class="card" style="--c:var(--blue)"><h3>Structured interviews</h3><ul><li><b>SCID-5</b> (adults)</li><li><b>ADIS-5</b> (adult and child or parent versions)</li><li><b>MINI 7.0</b> (shorter; adults and children)</li><li>Structured Clinical Interview for OCRDs for comorbidity</li></ul></div>
+    <div class="card" style="--c:var(--teal)"><h3>Severity scales</h3><ul><li><b>Y-BOCS</b> (gold standard) and <b>CY-BOCS</b>: checklist plus severity, self-report available</li><li><b>DY-BOCS</b>: symptom dimensions</li><li><b>FOCI</b>: short checklist, five severity items, DSM-5 dimensional scale</li></ul></div>
+    <div class="card" style="--c:var(--orange)"><h3>Other measures</h3><p>Sensory phenomena, insight, and <b>family accommodation</b> (reassurance, helping with avoidance, joining rituals).</p></div>
+    <div class="card" style="--c:var(--green)"><h3>Prevention</h3><ul><li>Primary: psychoeducation and reducing family accommodation in high-risk people</li><li>Secondary: early identification and management</li><li>Staging (at-risk to refractory) needs data</li></ul></div>
+  </div>
+</section>
+
+<section id="tx" class="reveal">
+  <h2>Management</h2>
+  <p class="lead">Alliance and psychoeducation first, then psychological and/or pharmacological treatment. Tailor to comorbidity and age.</p>
+  <div class="seg" data-seg>
+    <button class="on" data-p="t1">Psychoeducation</button><button data-p="t2">CBT and ERP</button><button data-p="t3">SSRIs</button><button data-p="t4">Choosing</button>
+  </div>
+  <div class="pane on" id="t1"><div class="grid">
+    <div class="card" style="--c:var(--blue)"><h3>Core elements</h3><ul><li>Reassure: common, increasingly well understood, treatable</li><li>Address stigma and <b>family accommodation</b>; include family, especially for children</li><li>Delays in seeking help: low knowledge, embarrassment, fear of exposure</li></ul></div>
+    <div class="card" style="--c:var(--purple)"><h3>Poor insight</h3><p><b>Motivational interviewing</b>: empathise, discuss benefits and costs of symptoms and of change. Work with advocacy groups.</p></div></div></div>
+  <div class="pane" id="t2"><div class="grid">
+    <div class="card" style="--c:var(--green)"><h3>CBT</h3><ul><li><b>Most evidence-based psychotherapy</b> for adults and children</li><li>Cognitive reappraisal plus behavioural intervention</li><li>Individual, group, in-person or internet</li></ul></div>
+    <div class="card" style="--c:var(--teal)"><h3>ERP</h3><p><b>Psychological treatment of choice.</b> Gradual, prolonged exposure to feared stimuli with abstention from compulsions. Adding cognitive components helps, particularly with poor insight or low exposure tolerance.</p></div>
+    <div class="card" style="--c:var(--orange)"><h3>Outcome</h3><ul><li>Best predictor: <b>adherence to homework</b></li><li>Number needed to treat: <b>3 for CBT</b>, <b>5 for SSRIs</b> (caveats: trial exclusions, placebo effect, patients on stable SSRIs)</li><li>Intensive formats (several sessions over days) tested, even first line</li></ul></div></div></div>
+  <div class="pane" id="t3"><div class="grid">
+    <div class="card" style="--c:var(--blue)"><h3>SSRIs: first-line drugs</h3><ul><li>Efficacy, tolerability, safety, no abuse potential</li><li><b>Higher doses</b> than for depression or other anxiety disorders: more efficacy, more dropout (GI symptoms, sexual dysfunction)</li><li>Similar effect sizes across SSRIs; choose by adverse effects, past response, interactions, comorbidity, cost</li></ul></div>
+    <div class="card" style="--c:var(--purple)"><h3>Clomipramine</h3><p>First agent shown effective. Meta-analyses favour it, but head-to-head trials show <b>equivalent efficacy</b>. SSRIs are safer and better tolerated, so first line.</p></div>
+    <div class="card" style="--c:var(--green)"><h3>Duration</h3><ul><li>Trial length <b>8–12 weeks</b> at adequate dose</li><li>Gains appear within <b>2 weeks</b>; early improvement at <b>4 weeks</b> predicts 12-week response</li><li>Maintain at least <b>12–24 months</b> after remission; relapse risk on stopping</li></ul></div></div></div>
+  <div class="pane" id="t4"><div class="grid">
+    <div class="card" style="--c:var(--green)"><h3>Favours CBT first</h3><ul><li>Patient prefers it; access to trained therapists</li><li>No comorbidity needing drugs</li><li>SSRIs not advised (bipolar, adverse effects, pregnancy)</li><li>Past CBT response; <b>paediatric OCD</b></li></ul></div>
+    <div class="card" style="--c:var(--blue)"><h3>Favours SSRI first</h3><ul><li>Patient prefers medication</li><li>Severe OCD preventing CBT engagement</li><li>Comorbidity where SSRIs are indicated (e.g. major depression)</li><li>CBT unavailable; past SSRI response</li></ul></div></div>
+    <div class="hy"><b>Comorbidity changes the plan:</b><p>Depression responds to first-line OCD drugs. With <b>bipolar disorder</b>, use mood stabilisers plus CBT. Add antipsychotics for psychotic symptoms or tics.</p></div></div>
+</section>
+
+<section id="resist" class="reveal">
+  <h2>Treatment resistance</h2>
+  <p class="lead">About half do not fully respond to first-line treatment (more in real-world trials).</p>
+  <div class="flow">
+    <div class="card" style="--c:var(--green)"><h3>1. First line</h3><p><b>CBT</b> (10–20 sessions, ERP plus family psychoeducation) or <b>SSRI</b> (maximum tolerated dose, at least 8 weeks).</p></div>
+    <div class="card" style="--c:var(--blue)"><h3>2. Inadequate response</h3><p>Combine SSRI with CBT. SSRI + CBT beat SSRI + risperidone. Check comorbidities.</p></div>
+    <div class="card" style="--c:var(--orange)"><h3>3. Switch or augment</h3><p><b>Switch:</b> second SSRI, clomipramine, or SNRI. Or a dose above the usual maximum.</p><p><b>Augment:</b> antipsychotic, clomipramine, glutamatergic agent, or deep rTMS.</p></div>
+    <div class="card" style="--c:var(--red)"><h3>4. Still no response</h3><p>Intensive outpatient or residential treatment. Consider <b>neurosurgery</b> after three SRI trials (including clomipramine), adequate CBT and disease incapacitation.</p></div>
+  </div>
+  <div class="grid" style="margin-top:30px">
+    <div class="card" style="--c:var(--purple)"><h3>Antipsychotic augmentation</h3><ul><li>Common; efficacy for <b>risperidone and aripiprazole</b></li><li>Only about <b>one-third</b> respond meaningfully</li><li>Monitor weight gain and metabolic effects</li></ul></div>
+    <div class="card" style="--c:var(--red)"><h3>Clomipramine + SSRI</h3><p>Effective (fluoxetine + clomipramine beat fluoxetine + quetiapine), but raises levels of both drugs: risk of <b>seizures, arrhythmia and serotonin syndrome</b>.</p></div>
+    <div class="card" style="--c:var(--green)"><h3>Glutamatergic agents</h3><p><b>N-acetylcysteine</b> has the largest evidence (3 of 5 RCTs positive). <b>Memantine</b> can be considered. Others studied: lamotrigine, topiramate, riluzole, ketamine.</p></div>
+  </div>
+  <details><summary>Factors linked to poor treatment outcome</summary><div class="body">
+    <span class="tag" style="--c:var(--red)">More severe OCD</span><span class="tag" style="--c:var(--red)">Sexual, religious, hoarding symptoms</span><span class="tag" style="--c:var(--red)">Poor insight</span><span class="tag" style="--c:var(--red)">More comorbidities</span><span class="tag" style="--c:var(--red)">Depression, agoraphobia, social anxiety</span><span class="tag" style="--c:var(--red)">Low adherence</span><span class="tag" style="--c:var(--red)">Resistance to change</span><span class="tag" style="--c:var(--orange)">Male sex</span><span class="tag" style="--c:var(--orange)">Single status</span><span class="tag" style="--c:var(--orange)">Lower SES or education</span><span class="tag" style="--c:var(--purple)">Family history of OCD</span><span class="tag" style="--c:var(--purple)">Poor alliance</span><span class="tag" style="--c:var(--purple)">High family accommodation</span><span class="tag" style="--c:var(--purple)">No early SSRI response</span></div></details>
+</section>
+
+<section id="surg" class="reveal">
+  <h2>Neuromodulation and neurosurgery</h2>
+  <div class="tablew"><table>
+    <tr><th>Approach</th><th>Details</th><th>Evidence</th></tr>
+    <tr><td><b>tDCS</b></td><td>Weak scalp current; SMA or dlPFC targets</td><td>Mostly open-label or case reports; promising</td></tr>
+    <tr><td><b>rTMS</b></td><td>Magnetic coil; SMA, dlPFC; deep rTMS to mPFC and ACC with tailored symptom provocation</td><td>Growing; <b>FDA approved deep rTMS</b></td></tr>
+    <tr><td><b>DBS</b></td><td>Implanted electrode; ALIC, ventral capsule or striatum, nucleus accumbens, STN, inferior thalamic peduncle</td><td><b>30–50%</b> respond; under 1% of treatment seekers</td></tr>
+    <tr><td><b>Ablative surgery</b></td><td>Capsulotomy, anterior cingulotomy, subcaudate tractotomy, limbic leucotomy; radiofrequency, radiosurgery, focused ultrasound</td><td><b>30–60%</b> respond. Gamma capsulotomy RCT: primary outcome not significant at 12 months; 7 of 12 (58%) responders at 54 months</td></tr>
+  </table></div>
+  <div class="hy warn"><b>Neurosurgery selection (Box 4):</b>
+    <p><b>Include:</b> OCD as main diagnosis; Y-BOCS at least 28 (14 if only obsessions or compulsions); 5 years of severe symptoms; 3 adequate SRI trials (one clomipramine), 2 augmentation strategies, 20 hours of ERP; age 18–75; capacity to consent.</p>
+    <p><b>Exclude:</b> comorbid disorder that may impair treatment (severe personality disorder, psychosis, substance use), brain disease, intellectual disability, head injury with amnesia, recent suicide attempt or active ideation.</p></div>
+  <p class="note" style="margin-top:12px">Alternatives (yogic meditation, mindfulness-based CBT, exercise, acupuncture) need more data before routine recommendation.</p>
+</section>
+
+<section id="qol" class="reveal">
+  <h2>Quality of life</h2>
+  <div class="grid">
+    <div class="card" style="--c:var(--pink)"><h3>Burden</h3><ul><li>QOL reduced in <b>all domains</b> (work, family, social), in adults and children</li><li>Caregivers also have lower QOL</li><li>Comparable to <b>schizophrenia</b>; comparison with depression inconsistent</li></ul></div>
+    <div class="card" style="--c:var(--orange)"><h3>Predictors</h3><ul><li>Severity, <b>comorbid depression</b>, hoarding dimension</li><li>Depressive symptoms <b>mediate</b> the OCD–QOL link, so treat both</li></ul></div>
+    <div class="card" style="--c:var(--green)"><h3>Treatment effects</h3><ul><li>Symptom improvement tracks QOL improvement</li><li>Higher QOL in responders and non-relapsers</li><li>Aim for <b>remission</b>, not just response</li></ul></div>
+    <div class="card" style="--c:var(--blue)"><h3>OCD-specific measure</h3><p>69-item measure with four domains: depression and OCD; restrictions from symptoms or avoidance; partner and family difficulties; self-concept and coping.</p></div>
+  </div>
+</section>
+
+<section id="out" class="reveal">
+  <h2>Outlook</h2>
+  <div class="grid">
+    <div class="card" style="--c:var(--red)"><h3>Mechanism gaps</h3><ul><li>Small, single-site imaging studies; variable replication</li><li>Imaging is correlational: cause or consequence?</li><li>Relevance of mouse grooming to human OCD debated</li></ul></div>
+    <div class="card" style="--c:var(--orange)"><h3>Diagnosis gaps</h3><ul><li>OCD often missed (not asked, not told) or mistreated, e.g. labelled psychosis and given antipsychotic monotherapy</li><li>Diagnosis relies on self-report; objective tests needed</li></ul></div>
+    <div class="card" style="--c:var(--green)"><h3>Treatment gaps</h3><ul><li>First-line treatments give minimal symptoms in up to <b>50%</b></li><li>Access to CBT varies; internet and app delivery</li><li>Adherence and relapse prevention</li><li>New: glutamate modulators, cannabinoids, acceptance and commitment therapy</li></ul></div>
+    <div class="card" style="--c:var(--purple)"><h3>Precision psychiatry</h3><p>Identify <b>brain signatures</b> cutting across diagnoses. NIH-funded five-site study (USA, Brazil, India, Netherlands, South Africa) in unmedicated patients.</p></div>
+  </div>
+</section>
+
+<section id="revise" class="reveal">
+  <h2>Revise</h2>
+  <p class="lead">Tap a card to flip it. Recall mode blurs the notes so you tap to reveal each point.</p>
+  <button class="pill" id="recall" style="margin-left:0">Recall mode: off</button>
+  <div class="fc-wrap" style="margin-top:16px" id="cards"></div>
+</section>
+</main>
+<footer>Study notes summarised from Stein et al., Nat Rev Dis Primers 2019. Comorbidity bars are approximate values read from Fig. 3. Verify clinical decisions against current guidelines.</footer>
+
+<script>
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const root=document.documentElement;
+try{const t=localStorage.getItem('asdtheme');if(t)root.dataset.theme=t}catch(e){}
+$('#theme').onclick=()=>{const dark=root.dataset.theme?root.dataset.theme==='dark':matchMedia('(prefers-color-scheme:dark)').matches;
+  root.dataset.theme=dark?'light':'dark';try{localStorage.setItem('asdtheme',root.dataset.theme)}catch(e){}};
+const bar=$('#bar'),links=$$('#links a');let tick=false;
+addEventListener('scroll',()=>{if(tick)return;tick=true;requestAnimationFrame(()=>{const h=document.documentElement;bar.style.transform='scaleX('+(h.scrollTop/(h.scrollHeight-h.clientHeight||1))+')';tick=false})},{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');$$('.fill',e.target).forEach(f=>f.style.width=f.dataset.w+'%');io.unobserve(e.target)}}),{threshold:.08});
+$$('.reveal').forEach(s=>io.observe(s));
+const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id));
+  const a=$('#links a.on');if(a){const n=$('#links');n.scrollLeft=a.offsetLeft-n.clientWidth/2+a.offsetWidth/2}}}),{rootMargin:'-40% 0px -55% 0px'});
+$$('main section').forEach(s=>so.observe(s));
+$$('[data-n]').forEach(el=>{const n=+el.dataset.n,s=el.dataset.s||'';let i=0;const t=setInterval(()=>{i+=Math.ceil(n/30);if(i>=n){i=n;clearInterval(t)}el.textContent=i+s},30)});
+$$('[data-seg]').forEach(g=>g.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+  $$('button',g).forEach(x=>x.classList.toggle('on',x===b));
+  $$('.pane',g.parentElement).forEach(p=>p.classList.toggle('on',p.id===b.dataset.p))}));
+const Q=[["Define obsessions and compulsions","Obsessions: intrusive, unwanted thoughts, images, urges with anxiety. Compulsions: repetitive behaviours or mental acts to reduce distress or follow rigid rules."],
+["Lifetime prevalence and peak onset","2–3%. Odds highest at 18–29 years. Males often before age 10; females in adolescence or peripartum."],
+["NCS-R comorbidity and treatment gap","90% have another lifetime disorder. Only 30.9% of severe cases got OCD-specific treatment."],
+["Five symptom dimensions","Contamination/cleaning, harm/checking, unacceptable thoughts/mental rituals, symmetry/ordering/counting, hoarding."],
+["Heritability and CNVs","Additive genetic ~40%, non-shared environment ~51%. 3.3-fold more large deletions, half at 16p13.11."],
+["Main circuit model","Parallel CSTC circuits: sensorimotor, dorsal cognitive, ventral cognitive, ventral motivational, plus frontolimbic and frontoparietal networks."],
+["Early vs late circuit changes","Early: anxiety and goal-directed behaviour. Late: habitual compulsivity (sensorimotor, dorsal, ventral cognitive)."],
+["Structural imaging hallmark","Larger putamen and basal ganglia (OCD-specific), smaller dmPFC, insula, and hippocampus (ENIGMA)."],
+["Neurotransmitters","Serotonin (SRI response), dopamine (D2 antagonist augmentation), glutamate (SLC1A1, GRIN2B, SAPAP3)."],
+["DSM-5 time criterion and insight specifiers","Over 1 hour a day or distress/impairment. Good or fair, poor, absent or delusional insight. Tic-related specifier."],
+["OCD vs ASD","OCD lacks social communication and reciprocity difficulties typical of ASD."],
+["Y-BOCS family","Y-BOCS and CY-BOCS (severity), DY-BOCS (dimensions), FOCI (short DSM-5 scale)."],
+["First-line treatments","ERP-based CBT or SSRIs at higher doses. SSRI trial 8–12 weeks; maintain 12–24 months. NNT 3 CBT vs 5 SSRIs."],
+["Predictor of CBT outcome","Adherence to between-session homework."],
+["SSRI-resistant augmentation","Risperidone or aripiprazole (one-third respond), clomipramine, N-acetylcysteine, memantine, deep rTMS."],
+["Neurosurgery criteria","Y-BOCS at least 28, 5 years severe, 3 SRI trials (one clomipramine), 2 augmentations, 20 h ERP, age 18–75. DBS responders 30–50%."]];
+$('#cards').innerHTML=Q.map(([q,a])=>`<button class="fc"><div><span>${q}</span><span>${a}</span></div></button>`).join('');
+$('#cards').addEventListener('click',e=>{const c=e.target.closest('.fc');if(c)c.classList.toggle('flip')});
+(()=>{const K=['exposure and response prevention','N-acetylcysteine','clomipramine','memantine','aripiprazole','risperidone','OCRDs','OCD','ERP','CBT','SSRIs','SSRI','SRIs','SRI','SNRI','CSTC','Y-BOCS','CY-BOCS','DY-BOCS','FOCI','DSM-5','ICD-11','PANDAS','PANS','DBS','rTMS','tDCS','NCS-R','ENIGMA','SAPAP3','SLC1A1','GRIN2B','SCID-5','ADIS-5','MINI'];
+ const re=new RegExp('(?<![A-Za-z])('+K.join('|')+')(?![A-Za-z])','g');
+ const w=document.createTreeWalker($('main'),NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest('b,.kw,button,#revise,h2,h3,th,.map,.tag,.stat,summary,.fill,.row')?NodeFilter.FILTER_REJECT:(re.lastIndex=0,re.test(n.nodeValue)?NodeFilter.FILTER_ACCEPT:NodeFilter.FILTER_REJECT)});
+ const L=[];while(w.nextNode())L.push(w.currentNode);
+ L.forEach(n=>{const s=document.createElement('span');s.innerHTML=n.nodeValue.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(re,'<span class="kw">$1</span>');n.replaceWith(...s.childNodes)});})();
+$('#hl').onclick=e=>{const off=document.body.classList.toggle('nohl');e.currentTarget.setAttribute('aria-pressed',!off);e.currentTarget.classList.toggle('active',!off)};$('#hl').classList.add('active');
+$$('#links a,.map a').forEach(a=>a.addEventListener('click',e=>{const t=$(a.getAttribute('href'));if(!t)return;e.preventDefault();scrollTo({top:t.getBoundingClientRect().top+scrollY-64,behavior:'smooth'})}));
+const rc=$('#recall');
+rc.onclick=()=>{const on=document.body.classList.toggle('recall');rc.classList.toggle('active',on);rc.textContent='Recall mode: '+(on?'on':'off');
+  $$('main .card p, main .card li, main .hy p').forEach(el=>el.classList.toggle('rc',on&&!el.closest('#revise')));
+  if(!on)$$('.rc').forEach(x=>x.classList.remove('rc','show'))};
+document.addEventListener('click',e=>{const el=e.target.closest('.rc');if(el)el.classList.add('show')});
+</script>
+</body>
+</html>
